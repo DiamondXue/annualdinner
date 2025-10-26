@@ -1,0 +1,21 @@
+{
+  "pages": [
+    "pages/login/login"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#1890ff",
+    "navigationBarTitleText": "公司活动签到",
+    "navigationBarTextStyle": "white",
+    "backgroundColor": "#f8f8f8"
+  },
+  "cloud": true,
+  "requiredPrivateInfos": ["getLocation"],
+  "permission": {
+    "scope.userLocation": {
+      "desc": "需要获取您的地理位置用于签到功能"
+    }
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

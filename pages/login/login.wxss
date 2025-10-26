@@ -1,0 +1,129 @@
+/* 登录页样式 */
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1890ff 0%, #52c41a 100%);
+  padding: 40rpx;
+}
+
+/* 头部区域 */
+.login-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 80rpx;
+}
+
+.logo {
+  width: 160rpx;
+  height: 160rpx;
+  margin-bottom: 32rpx;
+  border-radius: 50%;
+  background-color: #ffffff;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.1);
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 500;
+  color: #ffffff;
+  margin-bottom: 16rpx;
+  text-align: center;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.8);
+  text-align: center;
+}
+
+/* 表单区域 */
+.login-form {
+  width: 100%;
+  max-width: 600rpx;
+  background: #ffffff;
+  border-radius: 24rpx;
+  padding: 48rpx 32rpx;
+  box-shadow: 0 8rpx 32rpx rgba(0, 0, 0, 0.1);
+  margin-bottom: 32rpx;
+}
+
+/* 输入框组 */
+.input-group {
+  margin-bottom: 32rpx;
+}
+
+.input-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 32rpx;
+  border-bottom: 1rpx solid #ebedf0;
+  padding-bottom: 16rpx;
+}
+
+.input-label {
+  width: 120rpx;
+  font-size: 14px;
+  color: #646566;
+  margin-right: 24rpx;
+}
+
+.input-field {
+  flex: 1;
+  font-size: 14px;
+  color: #323233;
+  height: 48rpx;
+  line-height: 48rpx;
+}
+
+.input-field::placeholder {
+  color: #c8c9cc;
+}
+
+.login-button-container {
+  margin-top: 48rpx;
+}
+
+.login-button {
+  width: 100%;
+  background: #1890ff;
+  color: #ffffff;
+  border: none;
+  border-radius: 8rpx;
+  padding: 24rpx 0;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.login-button:active {
+  background: #096dd9;
+}
+
+.login-button[disabled] {
+  background: #d9d9d9;
+  color: #ffffff;
+}
+
+/* 底部提示 */
+.login-footer {
+  text-align: center;
+}
+
+.tips {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* 响应式设计 */
+@media (min-height: 800rpx) {
+  .login-container {
+    padding-top: 120rpx;
+  }
+
+  .login-header {
+    margin-bottom: 120rpx;
+  }
+}

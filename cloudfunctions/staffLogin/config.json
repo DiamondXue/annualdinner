@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "openapi": [
+      "security.msgSecCheck"
+    ]
+  },
+  "timeout": 5,
+  "memorySize": 128,
+  "triggers": [],
+  "environment": {
+    "variables": {}
+  }
+}

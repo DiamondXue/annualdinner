@@ -1,0 +1,22 @@
+{
+  "employees": [
+    {
+      "staffId": "A001",
+      "name": "张三",
+      "department": "技术部",
+      "password": "e10adc3949ba59abbe56e057f20f883e"
+    },
+    {
+      "staffId": "A002",
+      "name": "李四",
+      "department": "产品部",
+      "password": "e10adc3949ba59abbe56e057f20f883e"
+    },
+    {
+      "staffId": "A003",
+      "name": "王五",
+      "department": "市场部",
+      "password": "e10adc3949ba59abbe56e057f20f883e"
+    }
+  ]
+}
