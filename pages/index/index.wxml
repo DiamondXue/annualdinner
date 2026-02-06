@@ -1,0 +1,98 @@
+<!--pages/index/index.wxml-->
+<view class="container">
+  <!-- 用户信息栏 -->
+  <view class="user-info-section">
+    <view class="user-avatar">
+      <text class="avatar-text">{{userInfo.name.charAt(0)}}</text>
+    </view>
+    <view class="user-details">
+      <text class="user-name">{{userInfo.name}}</text>
+      <text class="user-department">{{userInfo.department}}</text>
+    </view>
+  </view>
+
+  <!-- 活动信息卡片 -->
+  <view class="event-card" wx:if="{{eventInfo}}">
+    <view class="event-header">
+      <text class="event-title">{{eventInfo.title}}</text>
+      <view class="event-status" wx:if="{{eventInfo.isActive}}">进行中</view>
+    </view>
+    <view class="event-info">
+      <view class="info-item">
+        <text class="info-label">活动时间：</text>
+        <text class="info-value">{{eventInfo.date}}</text>
+      </view>
+      <view class="info-item">
+        <text class="info-label">活动地点：</text>
+        <text class="info-value">{{eventInfo.location}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 功能导航网格 -->
+  <view class="feature-grid">
+    <view class="feature-item" bindtap="navigateToCheckIn">
+      <view class="feature-icon checkin-icon">
+        <text class="icon-text">📍</text>
+      </view>
+      <text class="feature-title">活动签到</text>
+      <text class="feature-desc">获取位置签到抽奖</text>
+    </view>
+
+    <view class="feature-item" bindtap="navigateToMap">
+      <view class="feature-icon map-icon">
+        <text class="icon-text">🗺️</text>
+      </view>
+      <text class="feature-title">座位导航</text>
+      <text class="feature-desc">查看座位位置</text>
+    </view>
+
+    <view class="feature-item" bindtap="navigateToLottery">
+      <view class="feature-icon lottery-icon">
+        <text class="icon-text">🎁</text>
+      </view>
+      <text class="feature-title">我的抽奖码</text>
+      <text class="feature-desc">查看抽奖号码</text>
+    </view>
+
+    <view class="feature-item" bindtap="navigateToProfile">
+      <view class="feature-icon profile-icon">
+        <text class="icon-text">👤</text>
+      </view>
+      <text class="feature-title">个人中心</text>
+      <text class="feature-desc">个人信息管理</text>
+    </view>
+  </view>
+
+  <!-- 活动日程 -->
+  <view class="schedule-section" wx:if="{{eventInfo && eventInfo.schedule}}">
+    <view class="section-header">
+      <text class="section-title">活动日程</text>
+      <text class="section-more" bindtap="showFullSchedule">查看全部</text>
+    </view>
+    <view class="schedule-list">
+      <view class="schedule-item" wx:for="{{eventInfo.schedule.slice(0, 3)}}" wx:key="time">
+        <view class="schedule-time">{{item.time}}</view>
+        <view class="schedule-content">
+          <text class="schedule-title">{{item.title}}</text>
+          <text class="schedule-speaker" wx:if="{{item.speaker}}">{{item.speaker}}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 签到状态 -->
+  <view class="checkin-status" wx:if="{{checkInStatus}}">
+    <view class="status-card">
+      <text class="status-title">签到状态</text>
+      <view class="status-content">
+        <text class="status-text">{{checkInStatus.isCheckedIn ? '已签到' : '未签到'}}</text>
+        <text class="status-time" wx:if="{{checkInStatus.checkInTime}}">{{checkInStatus.checkInTime}}</text>
+      </view>
+      <view class="lottery-code" wx:if="{{checkInStatus.lotteryCode}}">
+        <text class="code-label">您的抽奖码：</text>
+        <text class="code-value">{{checkInStatus.lotteryCode}}</text>
+      </view>
+    </view>
+  </view>
+</view>

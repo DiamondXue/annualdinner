@@ -1,3 +1,4 @@
+<!--pages/login/login.wxml-->
 <view class="login-container">
   <view class="login-header">
     <image class="logo" src="/images/logo.png" mode="aspectFit"></image>
@@ -18,17 +19,6 @@
           required
         />
       </view>
-      <view class="input-item">
-        <text class="input-label">密码</text>
-        <input
-          class="input-field"
-          type="password"
-          placeholder="请输入密码"
-          value="{{password}}"
-          bindinput="onPasswordChange"
-          required
-        />
-      </view>
     </view>
 
     <view class="login-button-container">
@@ -46,6 +36,6 @@
   </view>
 
   <view class="login-footer">
-    <text class="tips">首次登录请联系HR获取初始密码</text>
+    <text class="tips">请输入您的工号登录</text>
   </view>
 </view>

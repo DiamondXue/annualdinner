@@ -1,0 +1,104 @@
+<!--pages/lottery/lottery.wxml-->
+<view class="container">
+  <!-- 页面标题 -->
+  <view class="page-header">
+    <text class="page-title">我的抽奖码</text>
+    <text class="page-subtitle">签到成功后自动生成的唯一抽奖码</text>
+  </view>
+
+  <!-- 未签到状态 -->
+  <view class="no-lottery-section" wx:if="{{!hasCheckIn}}">
+    <view class="empty-icon">🎁</view>
+    <text class="empty-title">暂无抽奖码</text>
+    <text class="empty-desc">请先完成活动签到，签到成功后将自动生成抽奖码</text>
+    <button class="checkin-btn" bindtap="goToCheckIn">
+      立即签到
+    </button>
+  </view>
+
+  <!-- 已签到状态 -->
+  <view class="lottery-section" wx:else>
+    <!-- 抽奖码展示 -->
+    <view class="lottery-code-card">
+      <view class="code-header">
+        <text class="code-title">您的抽奖码</text>
+        <view class="code-status">
+          <text class="status-icon">✅</text>
+          <text class="status-text">已生效</text>
+        </view>
+      </view>
+
+      <view class="code-display">
+        <text class="code-value">{{lotteryCode}}</text>
+      </view>
+
+      <view class="code-actions">
+        <button class="action-btn copy-btn" bindtap="copyLotteryCode">
+          <text class="btn-icon">📋</text>
+          <text class="btn-text">复制</text>
+        </button>
+        <button class="action-btn share-btn" bindtap="shareLotteryCode">
+          <text class="btn-icon">📤</text>
+          <text class="btn-text">分享</text>
+        </button>
+        <button class="action-btn save-btn" bindtap="saveLotteryImage">
+          <text class="btn-icon">💾</text>
+          <text class="btn-text">保存</text>
+        </button>
+      </view>
+    </view>
+
+    <!-- 签到信息 -->
+    <view class="checkin-info-card">
+      <text class="info-title">签到信息</text>
+      <view class="info-content">
+        <view class="info-item">
+          <text class="info-label">签到时间：</text>
+          <text class="info-value">{{checkInInfo.checkInTime}}</text>
+        </view>
+        <view class="info-item">
+          <text class="info-label">签到地点：</text>
+          <text class="info-value">{{checkInInfo.locationName}}</text>
+        </view>
+        <view class="info-item">
+          <text class="info-label">活动名称：</text>
+          <text class="info-value">{{checkInInfo.eventTitle}}</text>
+        </view>
+      </view>
+    </view>
+
+    <!-- 抽奖说明 -->
+    <view class="lottery-rules-card">
+      <text class="rules-title">抽奖说明</text>
+      <view class="rules-content">
+        <text class="rule-item">• 每个抽奖码都是唯一的，与您的签到信息绑定</text>
+        <text class="rule-item">• 请妥善保存您的抽奖码，活动抽奖时将使用此号码</text>
+        <text class="rule-item">• 抽奖码可在"我的抽奖码"页面随时查看</text>
+        <text class="rule-item">• 如有疑问，请联系活动工作人员</text>
+      </view>
+    </view>
+
+    <!-- 抽奖码历史（可选） -->
+    <view class="history-section" wx:if="{{showHistory && lotteryHistory.length > 0}}">
+      <view class="history-header">
+        <text class="history-title">历史抽奖码</text>
+        <text class="history-toggle" bindtap="toggleHistory">{{showFullHistory ? '收起' : '展开全部'}}</text>
+      </view>
+      <view class="history-list">
+        <view class="history-item" wx:for="{{lotteryHistory.slice(0, showFullHistory ? lotteryHistory.length : 3)}}" wx:key="id">
+          <view class="history-code">{{item.code}}</view>
+          <view class="history-info">
+            <text class="history-event">{{item.eventTitle}}</text>
+            <text class="history-time">{{item.createTime}}</text>
+          </view>
+          <view class="history-status {{item.isWin ? 'win' : 'normal'}}">
+            {{item.isWin ? '已中奖' : '未中奖'}}
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 分享画布（隐藏） -->
+  <canvas canvas-id="shareCanvas" class="share-canvas" style="width: 600px; height: 400px; position: fixed; top: -9999px; left: -9999px;"></canvas>
+</view>

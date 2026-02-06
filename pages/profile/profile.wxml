@@ -1,0 +1,169 @@
+<!--pages/profile/profile.wxml-->
+<view class="container">
+  <!-- 用户信息卡片 -->
+  <view class="user-card">
+    <view class="user-avatar-section">
+      <view class="user-avatar">
+        <text class="avatar-text">{{userInfo.name.charAt(0)}}</text>
+      </view>
+      <view class="user-info">
+        <text class="user-name">{{userInfo.name}}</text>
+        <text class="user-id">工号：{{userInfo.staffId}}</text>
+        <text class="user-department">{{userInfo.department}}</text>
+      </view>
+    </view>
+
+    <view class="user-stats">
+      <view class="stat-item">
+        <text class="stat-number">{{userStats.checkInCount}}</text>
+        <text class="stat-label">累计签到</text>
+      </view>
+      <view class="stat-item">
+        <text class="stat-number">{{userStats.lotteryCount}}</text>
+        <text class="stat-label">获得抽奖码</text>
+      </view>
+      <view class="stat-item">
+        <text class="stat-number">{{userStats.winCount}}</text>
+        <text class="stat-label">中奖次数</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 当前活动状态 -->
+  <view class="current-status-card" wx:if="{{currentEvent}}">
+    <view class="status-header">
+      <text class="status-title">当前活动</text>
+      <view class="event-status {{currentEvent.isActive ? 'active' : 'inactive'}}">
+        {{currentEvent.isActive ? '进行中' : '已结束'}}
+      </view>
+    </view>
+
+    <view class="event-info">
+      <text class="event-name">{{currentEvent.title}}</text>
+      <text class="event-time">{{currentEvent.date}} {{currentEvent.time}}</text>
+    </view>
+
+    <view class="checkin-status">
+      <view class="status-item {{currentCheckIn.isCheckedIn ? 'checked' : 'unchecked'}}">
+        <view class="status-icon">{{currentCheckIn.isCheckedIn ? '✅' : '⭕'}}</view>
+        <view class="status-content">
+          <text class="status-label">{{currentCheckIn.isCheckedIn ? '已签到' : '未签到'}}</text>
+          <text class="status-desc" wx:if="{{currentCheckIn.checkInTime}}">{{currentCheckIn.checkInTime}}</text>
+        </view>
+      </view>
+
+      <view class="lottery-status {{currentCheckIn.lotteryCode ? 'has-code' : 'no-code'}}">
+        <view class="status-icon">{{currentCheckIn.lotteryCode ? '🎁' : '📄'}}</view>
+        <view class="status-content">
+          <text class="status-label">{{currentCheckIn.lotteryCode ? '抽奖码' : '无抽奖码'}}</text>
+          <text class="status-desc" wx:if="{{currentCheckIn.lotteryCode}}">{{currentCheckIn.lotteryCode}}</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="quick-actions" wx:if="{{currentEvent.isActive}}">
+      <button class="quick-btn primary" wx:if="{{!currentCheckIn.isCheckedIn}}" bindtap="goToCheckIn">
+        <text class="btn-icon">📍</text>
+        <text class="btn-text">立即签到</text>
+      </button>
+      <button class="quick-btn secondary" wx:if="{{currentCheckIn.lotteryCode}}" bindtap="viewLotteryCode">
+        <text class="btn-icon">🎁</text>
+        <text class="btn-text">查看抽奖码</text>
+      </button>
+      <button class="quick-btn secondary" bindtap="viewEventDetails">
+        <text class="btn-icon">📋</text>
+        <text class="btn-text">活动详情</text>
+      </button>
+    </view>
+  </view>
+
+  <!-- 功能菜单 -->
+  <view class="menu-section">
+    <text class="menu-title">功能菜单</text>
+
+    <view class="menu-grid">
+      <view class="menu-item" bindtap="goToCheckIn">
+        <view class="menu-icon checkin-icon">📍</view>
+        <text class="menu-text">活动签到</text>
+      </view>
+
+      <view class="menu-item" bindtap="goToMap">
+        <view class="menu-icon map-icon">🗺️</view>
+        <text class="menu-text">座位导航</text>
+      </view>
+
+      <view class="menu-item" bindtap="goToLottery">
+        <view class="menu-icon lottery-icon">🎁</view>
+        <text class="menu-text">我的抽奖码</text>
+      </view>
+
+      <view class="menu-item" bindtap="viewHistory">
+        <view class="menu-icon history-icon">📅</view>
+        <text class="menu-text">历史记录</text>
+      </view>
+
+      <view class="menu-item" bindtap="viewSettings">
+        <view class="menu-icon settings-icon">⚙️</view>
+        <text class="menu-text">设置</text>
+      </view>
+
+      <view class="menu-item" bindtap="contactSupport">
+        <view class="menu-icon support-icon">💬</view>
+        <text class="menu-text">联系客服</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 设置区域 -->
+  <view class="settings-section">
+    <text class="settings-title">设置与帮助</text>
+
+    <view class="settings-list">
+      <view class="setting-item" bindtap="toggleNotification">
+        <view class="setting-left">
+          <view class="setting-icon">🔔</view>
+          <text class="setting-text">活动通知</text>
+        </view>
+        <switch class="setting-switch" checked="{{settings.notifications}}" bindchange="onNotificationChange"/>
+      </view>
+
+      <view class="setting-item" bindtap="clearCache">
+        <view class="setting-left">
+          <view class="setting-icon">🗑️</view>
+          <text class="setting-text">清除缓存</text>
+        </view>
+        <text class="setting-value">{{cacheSize}}</text>
+      </view>
+
+      <view class="setting-item" bindtap="aboutApp">
+        <view class="setting-left">
+          <view class="setting-icon">ℹ️</view>
+          <text class="setting-text">关于应用</text>
+        </view>
+        <text class="setting-value">版本 {{appVersion}}</text>
+      </view>
+
+      <view class="setting-item" bindtap="logout">
+        <view class="setting-left">
+          <view class="setting-icon">🚪</view>
+          <text class="setting-text logout-text">退出登录</text>
+        </view>
+        <view class="setting-arrow">></view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 退出确认弹窗 -->
+  <view class="logout-modal" wx:if="{{showLogoutModal}}">
+    <view class="modal-overlay" bindtap="cancelLogout"></view>
+    <view class="modal-content">
+      <text class="modal-title">确认退出登录？</text>
+      <text class="modal-desc">退出后需要重新登录才能使用应用功能</text>
+
+      <view class="modal-actions">
+        <button class="modal-btn cancel" bindtap="cancelLogout">取消</button>
+        <button class="modal-btn confirm" bindtap="confirmLogout">确认退出</button>
+      </view>
+    </view>
+  </view>
+</view>

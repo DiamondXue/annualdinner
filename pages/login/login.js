@@ -5,7 +5,6 @@ Page({
    */
   data: {
     staffId: '',
-    password: '',
     isLoading: false,
     canSubmit: false
   },
@@ -49,8 +48,8 @@ Page({
    * 更新提交按钮状态
    */
   updateSubmitButtonState() {
-    const { staffId, password } = this.data
-    const canSubmit = staffId.trim().length > 0 && password.trim().length > 0
+    const { staffId } = this.data
+    const canSubmit = staffId.trim().length > 0
     this.setData({
       canSubmit: canSubmit
     })
@@ -60,10 +59,11 @@ Page({
    * 处理登录
    */
   handleLogin: function() {
-    const { staffId, password, canSubmit, isLoading } = this.data
+    const { staffId, isLoading } = this.data
 
     // 基础验证
-    if (!canSubmit || isLoading) {
+    const { canSubmit, isLoading: isLoadingState } = this.data
+    if (!canSubmit || isLoadingState) {
       return
     }
 
@@ -88,7 +88,42 @@ Page({
       isLoading: true
     })
 
-    // 调用云函数进行登录验证
+    // 本地测试模式：任何工号密码都可以登录
+    // 注意：生产环境请删除此逻辑
+    const isLocalTest = true // 设置为false可启用正式验证
+
+    if (isLocalTest) {
+      // 本地测试用户数据
+      const testUserInfo = {
+        staffId: staffId.trim(),
+        name: '测试用户',
+        department: '技术部'
+      }
+
+      // 保存用户信息
+      wx.setStorageSync('userInfo', testUserInfo)
+
+      // 显示成功提示
+      wx.showToast({
+        title: '登录成功',
+        icon: 'success',
+        duration: 1500
+      })
+
+      // 跳转到首页
+      setTimeout(() => {
+        wx.redirectTo({
+          url: '/pages/index/index'
+        })
+      }, 1500)
+
+      this.setData({
+        isLoading: false
+      })
+      return
+    }
+
+    // 正式环境：调用云函数进行登录验证
     wx.cloud.callFunction({
       name: 'staffLogin',
       data: {

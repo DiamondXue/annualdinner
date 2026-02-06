@@ -1,9 +1,8 @@
 # 项目名称：公司内部活动签到小程序
 
 ## 核心功能
-1.  员工身份认证
-    ◦   工号密码登录（与内部系统对接或本地验证）
-
+1.  员工身份认证（简化版）
+    ◦   仅工号登录（后台白名单验证）
     ◦   自动关联员工信息（部门、姓名）
 
 2.  抽奖互动
@@ -67,7 +66,7 @@
 4.  错误处理：网络请求、云函数调用、地理位置获取等操作需有完善的 fail 回调处理。
 
 ## 安全与性能
-1.  密码加密：在云函数中使用 crypto 模块进行 MD5 或更安全的加密处理。
+1.  工号白名单：所有允许登录的工号需在云数据库 allowed_staff_ids 集合中预先录入。
 2.  位置校验：距离计算在云端或前端进行，但关键签到操作必须在云函数中完成，防止篡改。
 3.  抽奖码唯一性：必须在云函数生成抽奖码时检查数据库，确保全局唯一。
 4.  权限控制：敏感接口（如获取位置、用户数据）需妥善处理授权逻辑和失败情况。
@@ -83,13 +82,13 @@ pages/
 
 ## 数据库设计 (CloudDB集合结构)
 
-// employees 员工表
+// allowed_staff_ids 员工工号白名单表
 {
   _id: string,
   staffId: string,    // 工号
   name: string,       // 姓名
   department: string, // 部门
-  password: string    // (加密存储)
+  createdAt: date     // 创建时间
 }
 
 // events 活动表
@@ -116,32 +115,36 @@ pages/
 
 ## 关键功能实现指南 (供Claude参考)
 
-1. 员工登录认证
+1. 员工登录认证（工号白名单验证）
 
-// pages/login/login.js - 云函数示例
+// pages/login/login.js - 简化版只验证工号
 Page({
-  data: { staffId: '', password: '' },
-  
+  data: { staffId: '' },
+
   handleLogin: function() {
+    if (!this.data.staffId) {
+      wx.showToast({ title: '请输入工号', icon: 'none' })
+      return
+    }
+
     wx.cloud.callFunction({
-      name: 'staffLogin', // 需创建的云函数
+      name: 'validateStaffId', // 新的云函数
       data: {
-        staffId: this.data.staffId,
-        password: this.data.password
+        staffId: this.data.staffId
       },
       success: res => {
         if (res.result.success) {
-          wx.setStorageSync('userInfo', res.result.userInfo) // 存储用户信息
+          wx.setStorageSync('userInfo', res.result.userInfo)
           wx.navigateTo({ url: '/pages/index/index' })
         } else {
-          wx.showToast({ title: '工号或密码错误', icon: 'none' })
+          wx.showToast({ title: '工号无效或未在白名单中', icon: 'none' })
         }
       }
     })
   }
 })
 
-•   云函数 (staffLogin) 需包含验证逻辑（比对云数据库中的工号和加密密码）。
+•   云函数 (validateStaffId) 只需验证工号是否在 allowed_staff_ids 集合中。
 
 2. 抽奖码生成逻辑 (确保唯一性)
 
@@ -233,7 +236,7 @@ function calculateDistance(lat1, lon1, lat2, lon2) { ... } // 具体实现需补
 ## 开发状态跟踪表
         模块       状态
 ---------------------------
-       登录页     未开始
+       登录页     进行中（简化为工号登录）
 ---------------------------
       活动首页    未开始
 ---------------------------

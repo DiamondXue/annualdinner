@@ -1,0 +1,97 @@
+<!--pages/checkin/checkin.wxml-->
+<view class="container">
+  <!-- 页面标题 -->
+  <view class="page-header">
+    <text class="page-title">活动签到</text>
+    <text class="page-subtitle">获取位置信息完成签到</text>
+  </view>
+
+  <!-- 活动信息 -->
+  <view class="event-info-card" wx:if="{{eventInfo}}">
+    <view class="event-title">{{eventInfo.title}}</view>
+    <view class="event-details">
+      <view class="detail-item">
+        <text class="detail-icon">📅</text>
+        <text class="detail-text">{{eventInfo.date}}</text>
+      </view>
+      <view class="detail-item">
+        <text class="detail-icon">📍</text>
+        <text class="detail-text">{{eventInfo.location}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 位置权限说明 -->
+  <view class="permission-notice" wx:if="{{!hasLocationAuth}}">
+    <view class="notice-icon">⚠️</view>
+    <view class="notice-content">
+      <text class="notice-title">需要获取您的位置信息</text>
+      <text class="notice-desc">用于验证您是否在现场范围内，签到后会生成抽奖码</text>
+    </view>
+  </view>
+
+  <!-- 签到状态 -->
+  <view class="checkin-status" wx:if="{{checkInStatus}}">
+    <view class="status-card checked-in">
+      <view class="status-icon">✅</view>
+      <view class="status-content">
+        <text class="status-title">已签到</text>
+        <text class="status-time">签到时间：{{checkInStatus.checkInTime}}</text>
+        <text class="status-location">签到地点：{{checkInStatus.locationName}}</text>
+      </view>
+    </view>
+
+    <view class="lottery-code-section" wx:if="{{checkInStatus.lotteryCode}}">
+      <text class="code-label">您的抽奖码</text>
+      <view class="code-display">
+        <text class="code-value">{{checkInStatus.lotteryCode}}</text>
+      </view>
+      <text class="code-desc">请保存好您的抽奖码，活动抽奖时将使用此号码</text>
+    </view>
+  </view>
+
+  <!-- 未签到状态 -->
+  <view class="checkin-section" wx:else>
+    <view class="location-status" wx:if="{{locationStatus}}">
+      <view class="location-card">
+        <view class="location-header">
+          <text class="location-title">当前位置</text>
+          <view class="refresh-btn" bindtap="refreshLocation">
+            <text class="refresh-icon">🔄</text>
+            <text class="refresh-text">刷新</text>
+          </view>
+        </view>
+        <view class="location-info">
+          <text class="location-address">{{locationStatus.address || '正在获取位置信息...'}}</text>
+          <view class="location-distance" wx:if="{{locationStatus.distance !== null}}">
+            <text class="distance-label">距离会场：</text>
+            <text class="distance-value {{locationStatus.distance <= 500 ? 'within-range' : 'out-of-range'}}">{{locationStatus.distance}}米</text>
+          </view>
+        </view>
+      </view>
+
+      <view class="distance-notice" wx:if="{{locationStatus.distance > 500}}">
+        <text class="notice-text">⚠️ 您当前距离会场{{locationStatus.distance}}米，请靠近会场后重试</text>
+      </view>
+    </view>
+
+    <!-- 签到按钮 -->
+    <view class="checkin-button-section">
+      <button
+        class="checkin-btn {{canCheckIn ? 'enabled' : 'disabled'}}"
+        bindtap="handleCheckIn"
+        disabled="{{!canCheckIn || isCheckingIn}}"
+        loading="{{isCheckingIn}}">
+        {{isCheckingIn ? '签到中...' : (hasLocationAuth ? '立即签到' : '获取位置权限')}}
+      </button>
+      <text class="button-desc">{{hasLocationAuth ? '点击签到获取抽奖码' : '请先授权位置信息'}}</text>
+    </view>
+  </view>
+
+  <!-- 权限请求按钮 -->
+  <view class="auth-button-section" wx:if="{{!hasLocationAuth && showAuthButton}}">
+    <button class="auth-btn" bindtap="requestLocationAuth">
+      授权位置信息
+    </button>
+  </view>
+</view>
