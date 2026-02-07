@@ -36,13 +36,7 @@ Page({
   /**
    * 密码输入变化
    */
-  onPasswordChange(event) {
-    const password = event.detail.value
-    this.setData({
-      password: password
-    })
-    this.updateSubmitButtonState()
-  },
+  // 密码已从简化登录流程中移除
 
   /**
    * 更新提交按钮状态
@@ -75,102 +69,39 @@ Page({
       return
     }
 
-    if (password.trim().length === 0) {
-      wx.showToast({
-        title: '请输入密码',
-        icon: 'none'
-      })
-      return
-    }
-
     // 开始登录流程
     this.setData({
       isLoading: true
     })
 
-    // 本地测试模式：任何工号密码都可以登录
-    // 注意：生产环境请删除此逻辑
-    const isLocalTest = true // 设置为false可启用正式验证
-
-    if (isLocalTest) {
-      // 本地测试用户数据
-      const testUserInfo = {
-        staffId: staffId.trim(),
-        name: '测试用户',
-        department: '技术部'
-      }
-
-      // 保存用户信息
-      wx.setStorageSync('userInfo', testUserInfo)
-
-      // 显示成功提示
-      wx.showToast({
-        title: '登录成功',
-        icon: 'success',
-        duration: 1500
-      })
-
-      // 跳转到首页
-      setTimeout(() => {
-        wx.redirectTo({
-          url: '/pages/index/index'
-        })
-      }, 1500)
-
-      this.setData({
-        isLoading: false
-      })
-      return
-    }
-
-    // 正式环境：调用云函数进行登录验证
+    // 调用云函数 validateStaffId 验证工号（简化版）
     wx.cloud.callFunction({
-      name: 'staffLogin',
+      name: 'validateStaffId',
       data: {
-        staffId: staffId.trim(),
-        password: password.trim()
+        staffId: staffId.trim()
       },
       success: (res) => {
-        const result = res.result
+        const result = res.result || {}
 
         if (result.success) {
           // 登录成功，保存用户信息
           wx.setStorageSync('userInfo', result.userInfo)
 
-          // 显示成功提示
-          wx.showToast({
-            title: '登录成功',
-            icon: 'success',
-            duration: 1500
-          })
+          wx.showToast({ title: '登录成功', icon: 'success', duration: 1200 })
 
-          // 跳转到首页
           setTimeout(() => {
-            wx.redirectTo({
-              url: '/pages/index/index'
-            })
-          }, 1500)
+            wx.redirectTo({ url: '/pages/index/index' })
+          }, 1200)
         } else {
-          // 登录失败，显示错误信息
-          wx.showToast({
-            title: result.message || '工号或密码错误',
-            icon: 'none',
-            duration: 2000
-          })
+          wx.showToast({ title: result.message || '工号无效或未在白名单中', icon: 'none', duration: 2000 })
         }
       },
       fail: (err) => {
-        console.error('登录云函数调用失败:', err)
-        wx.showToast({
-          title: '网络错误，请重试',
-          icon: 'none',
-          duration: 2000
-        })
+        console.error('validateStaffId 云函数调用失败:', err)
+        wx.showToast({ title: '网络错误，请重试', icon: 'none', duration: 2000 })
       },
       complete: () => {
-        this.setData({
-          isLoading: false
-        })
+        this.setData({ isLoading: false })
       }
     })
   },
