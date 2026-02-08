@@ -3,7 +3,7 @@
 const cloud = require('wx-server-sdk')
 
 cloud.init({
-  env: cloud.DYNAMIC_CURRENT_ENV
+  env: 'cloud1-1gq713wp159fb741'
 })
 
 // 云函数入口函数
