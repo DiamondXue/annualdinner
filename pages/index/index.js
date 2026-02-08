@@ -98,16 +98,14 @@ Page({
    */
   getDefaultEventInfo() {
     return {
-      title: '2024年度技术创新峰会',
-      date: '2024-12-20',
-      location: '总部大楼国际会议中心',
+      "title": "2026年度人工智能峰会",
+      "date": "2026-02-28",
+      "location": "广州丽思卡尔顿酒店",
       isActive: true,
       schedule: [
-        { time: '09:00-09:30', title: '开幕式', speaker: 'CEO' },
-        { time: '09:30-10:30', title: '主题演讲：AI未来', speaker: 'CTO' },
-        { time: '10:30-10:45', title: '茶歇', speaker: '' },
-        { time: '10:45-11:45', title: '技术分享：云原生架构', speaker: '架构师' },
-        { time: '14:00-15:00', title: '圆桌讨论：数字化转型', speaker: '各部门负责人' }
+        { time: '18:00-18:30', title: '入场签到', speaker: '酒店会议室' },
+        { time: '18:30-19:30', title: '主题演讲', speaker: '酒店会议室' },
+        { time: '19:30-20:30', title: '晚宴', speaker: '酒店宴会厅' }
       ]
     }
   },
@@ -157,20 +155,22 @@ Page({
   },
 
   /**
-   * 导航到抽奖码页面
+   * 导航到抽奖码页面（暂不开放）
    */
   navigateToLottery() {
-    wx.navigateTo({
-      url: '/pages/lottery/lottery'
+    wx.showToast({
+      title: '抽奖功能暂未开放',
+      icon: 'none'
     })
   },
 
   /**
-   * 导航到个人中心页面
+   * 导航到个人中心页面（暂不开放）
    */
   navigateToProfile() {
-    wx.navigateTo({
-      url: '/pages/profile/profile'
+    wx.showToast({
+      title: '个人中心暂未开放',
+      icon: 'none'
     })
   },
 
@@ -179,9 +179,12 @@ Page({
    */
   showFullSchedule() {
     if (this.data.eventInfo && this.data.eventInfo.schedule) {
-      const scheduleText = this.data.eventInfo.schedule.map(item =>
-        `${item.time} - ${item.title}${item.speaker ? ' (' + item.speaker + ')' : ''}`
-      ).join('\n')
+      const scheduleText = this.data.eventInfo.schedule.map(item => {
+        const timePart = item.time.padEnd(11) // 固定时间部分宽度为11字符
+        const titlePart = item.title
+        const speakerPart = item.speaker ? ` (${item.speaker})` : ''
+        return `${timePart} ${titlePart}${speakerPart}`
+      }).join('\n')
 
       wx.showModal({
         title: '活动日程',

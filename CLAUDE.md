@@ -222,12 +222,13 @@ function calculateDistance(lat1, lon1, lat2, lon2) { ... } // 具体实现需补
 
 // data/event.json - 活动数据示例
 {
-  "title": "2024年度技术创新峰会",
-  "date": "2024-12-20",
-  "location": "总部大楼国际会议中心",
+  "title": "2026年度人工智能峰会",
+  "date": "2026-02-28",
+  "location": "广州丽思卡尔顿酒店",
   "schedule": [
-    { "time": "09:00-09:30", "title": "开幕式", "speaker": "CEO" },
-    { "time": "09:30-10:30", "title": "主题演讲：AI未来", "speaker": "CTO" }
+    { time: '18:00-18:30', title: '入场签到', speaker: '酒店会议室' },
+    { time: '18:30-19:30', title: '主题演讲：AI未来', speaker: '酒店会议室' },
+    { time: '19:30-20:30', title: '晚宴', speaker: '' }
   ]
 }
 

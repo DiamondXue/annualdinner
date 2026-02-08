@@ -36,7 +36,7 @@
         <text class="icon-text">📍</text>
       </view>
       <text class="feature-title">活动签到</text>
-      <text class="feature-desc">获取位置签到抽奖</text>
+      <text class="feature-desc">获取位置签到</text>
     </view>
 
     <view class="feature-item" bindtap="navigateToMap">

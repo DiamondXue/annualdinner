@@ -3,7 +3,7 @@
   <view class="login-header">
     <image class="logo" src="/images/logo.png" mode="aspectFit"></image>
     <text class="title">公司活动签到</text>
-    <text class="subtitle">欢迎参加年度技术创新峰会</text>
+    <text class="subtitle">欢迎参加年度人工智能峰会</text>
   </view>
 
   <view class="login-form">

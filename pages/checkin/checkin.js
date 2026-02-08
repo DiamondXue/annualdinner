@@ -108,12 +108,12 @@ Page({
    */
   getDefaultEventInfo() {
     return {
-      title: '2024年度技术创新峰会',
-      date: '2024-12-20',
-      location: '总部大楼国际会议中心',
+      title: '2026年度人工智能峰会',
+      date: '2026-02-28',
+      location: '广州丽思卡尔顿酒店',
       geoPoint: {
-        latitude: 39.9042,
-        longitude: 116.4074
+        latitude: 23.116344,
+        longitude: 113.327265
       }
     }
   },
