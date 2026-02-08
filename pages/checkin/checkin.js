@@ -122,21 +122,48 @@ Page({
     try {
       const userInfo = wx.getStorageSync('userInfo')
       if (!userInfo || !userInfo.staffId) return
-
+  
+      // 先检查本地是否有缓存
+      const localCheckIn = wx.getStorageSync('checkInStatus')
+      if (localCheckIn && localCheckIn.checkInTime) {
+        this.setData({
+          checkInStatus: {
+            ...localCheckIn,
+            isCheckedIn: true // 本地缓存视为已签到
+          }
+        })
+      }
+  
+      // 从服务器获取最新状态
       const res = await wx.cloud.callFunction({
         name: 'getCheckInStatus',
         data: {
           staffId: userInfo.staffId
         }
       })
-
-      if (res.result && res.result.success && res.result.data) {
-        this.setData({
-          checkInStatus: res.result.data
-        })
+  
+      console.log('签到状态响应:', res) // 调试用
+  
+      if (res.result && res.result.success) {
+        const serverData = res.result.data || {}
+        const newStatus = {
+          ...serverData,
+          // 统一判断条件
+          isCheckedIn: serverData.status === 'checkedIn' || 
+                      serverData.isCheckedIn ||
+                      !!serverData.checkInTime
+        }
+        
+        this.setData({ checkInStatus: newStatus })
+        // 更新本地缓存
+        wx.setStorageSync('checkInStatus', newStatus)
       }
     } catch (error) {
       console.error('获取签到状态失败:', error)
+      wx.showToast({
+        title: '获取状态失败，请下拉刷新',
+        icon: 'none'
+      })
     }
   },
 
@@ -301,7 +328,7 @@ Page({
 
       this.setData({
         locationStatus: locationStatus,
-        canCheckIn: distance !== null && distance <= 500 && location.accuracy <= 100
+        canCheckIn: distance !== null && distance <= 5000 && location.accuracy <= 100
       })
 
       wx.hideLoading()

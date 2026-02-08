@@ -41,13 +41,14 @@
       </view>
     </view>
 
-    <view class="lottery-code-section" wx:if="{{checkInStatus.lotteryCode}}">
+    <!-- 抽奖码显示已隐藏 -->
+    <!-- <view class="lottery-code-section" wx:if="{{checkInStatus.lotteryCode}}">
       <text class="code-label">您的抽奖码</text>
       <view class="code-display">
         <text class="code-value">{{checkInStatus.lotteryCode}}</text>
       </view>
       <text class="code-desc">请保存好您的抽奖码，活动抽奖时将使用此号码</text>
-    </view>
+    </view> -->
   </view>
 
   <!-- 未签到状态 -->

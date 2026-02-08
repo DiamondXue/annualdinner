@@ -86,13 +86,16 @@
     <view class="status-card">
       <text class="status-title">签到状态</text>
       <view class="status-content">
-        <text class="status-text">{{checkInStatus.isCheckedIn ? '已签到' : '未签到'}}</text>
+        <text class="status-text">
+          {{checkInStatus.isCheckedIn || checkInStatus.checkInTime ? '已签到' : '未签到'}}
+        </text>
         <text class="status-time" wx:if="{{checkInStatus.checkInTime}}">{{checkInStatus.checkInTime}}</text>
       </view>
-      <view class="lottery-code" wx:if="{{checkInStatus.lotteryCode}}">
+      <!-- 抽奖码暂时隐藏 -->
+      <!-- <view class="lottery-code" wx:if="{{checkInStatus.lotteryCode}}">
         <text class="code-label">您的抽奖码：</text>
         <text class="code-value">{{checkInStatus.lotteryCode}}</text>
-      </view>
+      </view> -->
     </view>
   </view>
 </view>
