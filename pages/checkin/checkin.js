@@ -150,12 +150,24 @@ Page({
 
       this.setData({
         hasLocationAuth: !!hasAuth,
-        showAuthButton: hasAuth === false // 只有被拒绝过才显示授权按钮
+        showAuthButton: hasAuth === undefined || hasAuth === false
       })
 
       if (hasAuth) {
         // 已有权限，获取位置
         await this.getLocation()
+      } else if (hasAuth === false) {
+        // 用户之前拒绝过，显示引导提示
+        wx.showModal({
+          title: '需要位置权限',
+          content: '请允许获取您的位置信息，用于验证签到位置',
+          confirmText: '去设置',
+          success: (res) => {
+            if (res.confirm) {
+              this.openSettingForAuth()
+            }
+          }
+        })
       }
     } catch (error) {
       console.error('检查权限失败:', error)
@@ -167,7 +179,12 @@ Page({
    */
   async requestLocationAuth() {
     try {
-      const res = await wx.authorize({
+      wx.showLoading({
+        title: '请求权限中...',
+        mask: true
+      })
+
+      await wx.authorize({
         scope: 'scope.userLocation'
       })
 
@@ -176,14 +193,49 @@ Page({
         showAuthButton: false
       })
 
-      // 获取位置
+      wx.hideLoading()
       await this.getLocation()
     } catch (error) {
       console.error('授权失败:', error)
-      wx.showToast({
-        title: '需要位置权限才能签到',
-        icon: 'none'
-      })
+      wx.hideLoading()
+      
+      if (error.errMsg.includes('auth deny') || error.errMsg.includes('auth denied')) {
+        // 用户拒绝授权，引导去设置页
+        wx.showModal({
+          title: '权限被拒绝',
+          content: '请在系统设置中允许位置权限，否则无法完成签到',
+          confirmText: '去设置',
+          success: (res) => {
+            if (res.confirm) {
+              this.openSettingForAuth()
+            }
+          }
+        })
+      } else {
+        wx.showToast({
+          title: '获取位置权限失败',
+          icon: 'none',
+          duration: 2000
+        })
+      }
+    }
+  },
+
+  /**
+   * 打开设置页授权
+   */
+  async openSettingForAuth() {
+    try {
+      const setting = await wx.openSetting()
+      if (setting.authSetting['scope.userLocation']) {
+        this.setData({
+          hasLocationAuth: true,
+          showAuthButton: false
+        })
+        await this.getLocation()
+      }
+    } catch (error) {
+      console.error('打开设置页失败:', error)
     }
   },
 

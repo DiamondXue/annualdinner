@@ -1,7 +1,6 @@
 
 // 云函数入口文件
 const cloud = require('wx-server-sdk')
-
 cloud.init({
   env: 'cloud1-1gq713wp159fb741' // 使用您的环境ID
 })
@@ -20,9 +19,9 @@ exports.main = async (event, context) => {
     }
 
     // 查询签到记录
-    const res = await db.collection('check_in_records')
+    const res = await db.collection('ai_summit_check_in_records')
       .where({
-        staffId: staffId.trim()
+        staffId: staffId
       })
       .orderBy('checkInTime', 'desc')
       .limit(1)
