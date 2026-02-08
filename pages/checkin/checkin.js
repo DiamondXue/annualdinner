@@ -110,11 +110,8 @@ Page({
     return {
       title: '2026年度人工智能峰会',
       date: '2026-02-28',
-      location: '广州丽思卡尔顿酒店',
-      geoPoint: {
-        latitude: 23.116344,
-        longitude: 113.327265
-      }
+      location: '广州丽思卡尔顿酒店'
+      // geoPoint 现在由云函数从数据库获取
     }
   },
 
@@ -195,10 +192,16 @@ Page({
    */
   async getLocation() {
     try {
+      wx.showLoading({
+        title: '获取位置中...',
+        mask: true
+      })
+
       // 获取当前位置
       const location = await wx.getLocation({
         type: 'gcj02',
-        altitude: false
+        altitude: false,
+        isHighAccuracy: true // 开启高精度定位
       })
 
       // 计算距离
@@ -213,14 +216,26 @@ Page({
         )
       }
 
-      // 逆地址解析（使用腾讯地图API）
-      let address = '位置获取成功'
+      // 使用腾讯地图逆地址解析
+      let address = '位置获取中...'
+      let locationName = '当前位置'
       try {
-        // 这里可以调用腾讯地图API获取地址描述
-        // 为了本地测试，使用简化地址
-        address = `纬度: ${location.latitude.toFixed(6)}, 经度: ${location.longitude.toFixed(6)}`
+        const mapRes = await wx.request({
+          url: 'https://apis.map.qq.com/ws/geocoder/v1/',
+          data: {
+            location: `${location.latitude},${location.longitude}`,
+            key: '您的小程序腾讯地图KEY', // 请替换为实际KEY
+            get_poi: 0
+          }
+        })
+        
+        if (mapRes.data && mapRes.data.status === 0) {
+          address = mapRes.data.result.address || '位置获取成功'
+          locationName = mapRes.data.result.formatted_addresses?.recommend || '当前位置'
+        }
       } catch (e) {
         console.error('地址解析失败:', e)
+        address = `纬度: ${location.latitude.toFixed(6)}, 经度: ${location.longitude.toFixed(6)}`
       }
 
       const locationStatus = {
@@ -228,16 +243,20 @@ Page({
         longitude: location.longitude,
         address: address,
         distance: distance,
-        locationName: '当前位置'
+        locationName: locationName,
+        accuracy: location.accuracy || 0
       }
 
       this.setData({
         locationStatus: locationStatus,
-        canCheckIn: distance !== null && distance <= 500
+        canCheckIn: distance !== null && distance <= 500 && location.accuracy <= 100
       })
+
+      wx.hideLoading()
 
     } catch (error) {
       console.error('获取位置失败:', error)
+      wx.hideLoading()
 
       let errorMsg = '获取位置失败'
       if (error.errMsg && error.errMsg.includes('auth')) {
@@ -248,11 +267,14 @@ Page({
         })
       } else if (error.errMsg && error.errMsg.includes('enable')) {
         errorMsg = '请开启手机定位服务'
+      } else if (error.errMsg && error.errMsg.includes('timeout')) {
+        errorMsg = '定位超时，请重试'
       }
 
       wx.showToast({
         title: errorMsg,
-        icon: 'none'
+        icon: 'none',
+        duration: 2000
       })
     }
   },
