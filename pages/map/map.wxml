@@ -1,142 +1,29 @@
-<!--pages/map/map.wxml-->
+
 <view class="container">
-  <!-- 页面标题 -->
-  <view class="page-header">
-    <text class="page-title">座位导航</text>
-    <text class="page-subtitle">输入座位号查看位置信息</text>
+  <view class="search-box">
+    <input placeholder="输入桌号" value="{{seatNumber}}" bindinput="onSeatInput" />
+    <button bindtap="searchSeat" loading="{{isSearching}}">搜索</button>
   </view>
 
-  <!-- 座位搜索 -->
-  <view class="search-section">
-    <view class="search-box">
-      <input
-        class="search-input"
-        placeholder="请输入座位号 (如: A12, B08)"
-        value="{{seatNumber}}"
-        bindinput="onSeatInput"
-        bindconfirm="searchSeat"
-        confirm-type="search"
-      />
-      <button class="search-btn" bindtap="searchSeat" disabled="{{!seatNumber || isSearching}}">
-        {{isSearching ? '搜索中...' : '搜索'}}
-      </button>
-    </view>
-    <text class="search-tips">提示：座位号格式为"字母+数字"，如 A12、B05、C18</text>
-  </view>
-
-  <!-- 地图容器 -->
-  <view class="map-container" wx:if="{{hasMapKey}}">
-    <map
-      id="seatMap"
-      longitude="{{mapLongitude}}"
-      latitude="{{mapLatitude}}"
-      scale="{{mapScale}}"
-      markers="{{markers}}"
-      polyline="{{polyline}}"
-      bindmarkertap="onMarkerTap"
-      bindcallouttap="onCalloutTap"
-      show-location="{{true}}"
-      style="width: 100%; height: 400px;"
-      subkey="{{mapKey}}" />
-
-    <!-- 地图控制按钮 -->
-    <view class="map-controls">
-      <button class="control-btn" bindtap="locateCurrentPosition">
-        <text class="btn-icon">📍</text>
-        <text class="btn-text">我的位置</text>
-      </button>
-      <button class="control-btn" bindtap="resetMapView">
-        <text class="btn-icon">🎯</text>
-        <text class="btn-text">重置视图</text>
-      </button>
-      <button class="control-btn" bindtap="zoomIn">
-        <text class="btn-icon">➕</text>
-        <text class="btn-text">放大</text>
-      </button>
-      <button class="control-btn" bindtap="zoomOut">
-        <text class="btn-icon">➖</text>
-        <text class="btn-text">缩小</text>
-      </button>
-    </view>
-  </view>
-
-  <!-- 无地图密钥提示 -->
-  <view class="no-map-key-notice" wx:else>
-    <view class="notice-icon">🗺️</view>
-    <view class="notice-content">
-      <text class="notice-title">地图功能暂不可用</text>
-      <text class="notice-desc">需要配置腾讯地图API密钥才能显示地图</text>
-    </view>
-  </view>
-
-  <!-- 座位信息 -->
-  <view class="seat-info-section" wx:if="{{selectedSeat}}">
-    <view class="seat-info-card">
-      <view class="seat-header">
-        <text class="seat-number">座位号：{{selectedSeat.seatNumber}}</text>
-        <view class="seat-status {{selectedSeat.isAvailable ? 'available' : 'occupied'}}">
-          {{selectedSeat.isAvailable ? '空闲' : '已占用'}}
-        </view>
-      </view>
-
-      <view class="seat-details">
-        <view class="detail-item">
-          <text class="detail-label">区域：</text>
-          <text class="detail-value">{{selectedSeat.area}}</text>
-        </view>
-        <view class="detail-item">
-          <text class="detail-label">排数：</text>
-          <text class="detail-value">{{selectedSeat.row}}排</text>
-        </view>
-        <view class="detail-item">
-          <text class="detail-label">座位类型：</text>
-          <text class="detail-value">{{selectedSeat.type}}</text>
-        </view>
-        <view class="detail-item" wx:if="{{selectedSeat.description}}">
-          <text class="detail-label">描述：</text>
-          <text class="detail-value">{{selectedSeat.description}}</text>
-        </view>
-      </view>
-
-      <view class="navigation-actions" wx:if="{{selectedSeat.coordinates}}">
-        <button class="nav-btn primary" bindtap="navigateToSeat">
-          <text class="btn-icon">🧭</text>
-          <text class="btn-text">导航到座位</text>
-        </button>
-        <button class="nav-btn secondary" bindtap="showRouteOnMap">
-          <text class="btn-icon">📍</text>
-          <text class="btn-text">地图显示</text>
-        </button>
-      </view>
-    </view>
-  </view>
-
-  <!-- 搜索结果为空 -->
-  <view class="empty-result" wx:if="{{searched && !selectedSeat}}">
-    <view class="empty-icon">🔍</view>
-    <text class="empty-text">未找到座位 "{{searchedSeatNumber}}"</text>
-    <text class="empty-tips">请检查座位号是否正确，或联系工作人员</text>
-  </view>
-
-  <!-- 座位图例 -->
-  <view class="legend-section" wx:if="{{hasMapKey}}">
-    <text class="legend-title">图例说明</text>
-    <view class="legend-items">
-      <view class="legend-item">
-        <view class="legend-icon available"></view>
-        <text class="legend-text">空闲座位</text>
-      </view>
-      <view class="legend-item">
-        <view class="legend-icon occupied"></view>
-        <text class="legend-text">已占用</text>
-      </view>
-      <view class="legend-item">
-        <view class="legend-icon current"></view>
-        <text class="legend-text">我的位置</text>
-      </view>
-      <view class="legend-item">
-        <view class="legend-icon selected"></view>
-        <text class="legend-text">已选择</text>
+  <!-- 桌号圆圈矩阵 -->
+  <view class="table-grid">
+    <view wx:for="{{9}}" wx:for-item="row" wx:key="row-{{row}}" class="table-row">
+      <!-- 
+        编号顺序说明：
+        第一排: 1 2 3 4 5 6
+        第二排: 7 8 9 10 11 12
+        ...
+        第九排: 49 50 51 52 53 54
+      -->
+              <view
+              wx:for="{{6}}"
+              wx:for-item="col"
+              wx:key="col-{{col}}"
+              class="table-circle {{selectedTable === (row * 6 + col + 1) ? 'active' : ''}}"
+              data-number="{{row * 6 + col + 1}}"
+              bindtap="selectTable"
+            >
+              <text>{{row * 6 + col + 1}}</text>
       </view>
     </view>
   </view>
