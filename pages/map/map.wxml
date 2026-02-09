@@ -5,6 +5,11 @@
     <button bindtap="searchSeat" loading="{{isSearching}}">搜索</button>
   </view>
 
+  <!-- 舞台🌟 -->
+  <view class="stage">
+    <text class="stage-text">舞台🌟</text>
+  </view>
+
   <!-- 桌号圆圈矩阵 -->
   <view class="table-grid">
     <view wx:for="{{9}}" wx:for-item="row" wx:key="row-{{row}}" class="table-row">
