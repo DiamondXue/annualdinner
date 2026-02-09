@@ -44,7 +44,8 @@ exports.main = async (event, context) => {
       userInfo: {
         staffId: staffInfo.staffId,
         name: staffInfo.name,
-        department: staffInfo.department
+        department: staffInfo.department,
+        tableNumber: staffInfo.tableNumber
       }
     }
 

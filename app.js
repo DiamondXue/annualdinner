@@ -40,9 +40,12 @@ App({
 
   // 设置全局用户信息
   setGlobalUserInfo(userInfo) {
-    this.globalData.userInfo = userInfo
+    this.globalData.userInfo = {
+      ...userInfo,
+      tableNumber: userInfo.tableNumber || null
+    }
     this.globalData.isLoggedIn = true
-    wx.setStorageSync('userInfo', userInfo)
+    wx.setStorageSync('userInfo', this.globalData.userInfo)
   },
 
   // 清除全局用户信息

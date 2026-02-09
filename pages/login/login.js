@@ -85,7 +85,8 @@ Page({
 
         if (result.success) {
           // 登录成功，保存用户信息
-          wx.setStorageSync('userInfo', result.userInfo)
+          const app = getApp()
+          app.setGlobalUserInfo(result.userInfo)
 
           wx.showToast({ title: '登录成功', icon: 'success', duration: 1200 })
 

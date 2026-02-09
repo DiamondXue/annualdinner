@@ -1,0 +1,58 @@
+<view class="container">
+  <view class="input-box">
+    <input placeholder="输入工号" value="{{staffId}}" bindinput="onInputChange" />
+    <button bindtap="debugStaff" type="primary">查询员工信息</button>
+  </view>
+
+  <view wx:if="{{debugResult}}" class="result-box">
+    <text class="title">查询结果：</text>
+    <view class="item">
+      <text class="label">成功状态：</text>
+      <text class="value">{{debugResult.success}}</text>
+    </view>
+    <view class="item">
+      <text class="label">消息：</text>
+      <text class="value">{{debugResult.message}}</text>
+    </view>
+
+    <view wx:if="{{debugResult.userInfo}}" class="user-info">
+      <text class="sub-title">用户信息：</text>
+      <view class="item">
+        <text class="label">工号：</text>
+        <text class="value">{{debugResult.userInfo.staffId}}</text>
+      </view>
+      <view class="item">
+        <text class="label">姓名：</text>
+        <text class="value">{{debugResult.userInfo.name}}</text>
+      </view>
+      <view class="item">
+        <text class="label">部门：</text>
+        <text class="value">{{debugResult.userInfo.department}}</text>
+      </view>
+      <view class="item">
+        <text class="label">桌号：</text>
+        <text class="value">{{debugResult.userInfo.tableNumber}}</text>
+      </view>
+    </view>
+
+    <view wx:if="{{debugResult.debug}}" class="debug-info">
+      <text class="sub-title">调试信息：</text>
+      <view class="item">
+        <text class="label">原始数据 keys：</text>
+        <text class="value">{{debugResult.debug.allKeys.join(', ')}}</text>
+      </view>
+      <view class="item">
+        <text class="label">包含 tableNumber 字段：</text>
+        <text class="value">{{debugResult.debug.hasTableNumber}}</text>
+      </view>
+      <view class="item">
+        <text class="label">tableNumber 值：</text>
+        <text class="value">{{debugResult.debug.tableNumberValue}}</text>
+      </view>
+      <view class="item">
+        <text class="label">tableNumber 类型：</text>
+        <text class="value">{{debugResult.debug.typeOfTableNumber}}</text>
+      </view>
+    </view>
+  </view>
+</view>

@@ -85,10 +85,11 @@ pages/
 // allowed_staff_ids 员工工号白名单表
 {
   _id: string,
-  staffId: string,    // 工号
-  name: string,       // 姓名
-  department: string, // 部门
-  createdAt: date     // 创建时间
+  staffId: string,      // 工号
+  name: string,         // 姓名
+  department: string,   // 部门
+  tableNumber: number,  // 桌号（1-54）
+  createdAt: date       // 创建时间
 }
 
 // events 活动表

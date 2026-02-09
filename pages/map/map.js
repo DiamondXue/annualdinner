@@ -17,7 +17,26 @@ Page({
     })()
   },
 
-  onLoad() {},
+  onLoad() {
+    // 检查是否有已登录员工
+    const userInfo = wx.getStorageSync('userInfo');
+
+    if (userInfo && userInfo.tableNumber != null && userInfo.tableNumber > 0) {
+      const tableNum = userInfo.tableNumber;
+      this.setData({
+        seatNumber: tableNum.toString(),
+        selectedTable: tableNum
+      });
+      wx.showToast({
+        title: `您的桌号: ${tableNum}`,
+        icon: 'none',
+        duration: 2000
+      });
+    } else {
+      // 如果桌号为空，可以在这里显示提示
+      console.log('用户桌号为空或未分配');
+    }
+  },
 
   onSeatInput(e) {
     this.setData({
