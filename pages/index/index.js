@@ -149,8 +149,16 @@ Page({
    * 导航到座位地图页面
    */
   navigateToMap() {
+    const userInfo = wx.getStorageSync('userInfo');
+    let url = '/pages/map/map';
+
+    // 如果有桌号，作为参数传递
+    if (userInfo && userInfo.tableNumber) {
+      url += '?tableNumber=' + userInfo.tableNumber;
+    }
+
     wx.navigateTo({
-      url: '/pages/map/map'
+      url
     })
   },
 

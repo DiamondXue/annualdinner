@@ -86,6 +86,48 @@
   color: #fff;
 }
 
+/* 用户桌号特殊样式 */
+.table-circle.user-table {
+  background-color: #52c41a;
+  border-color: #389e0d;
+  box-shadow: 0 1px 8px rgba(82,196,26,0.4);
+  position: relative;
+  animation: pulse 2s infinite;
+}
+
+.table-circle.user-table text {
+  color: #fff;
+  font-weight: bold;
+}
+
+/* 脉冲动画 */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* 用户桌号信息提示 */
+.user-table-info {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #52c41a;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+  box-shadow: 0 4px 12px rgba(82,196,26,0.3);
+  z-index: 1000;
+}
+
 /* 按钮样式 */
 button {
   background-color: #1890ff;

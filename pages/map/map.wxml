@@ -1,8 +1,9 @@
 
 <view class="container">
-  <view class="search-box">
-    <input placeholder="输入桌号" value="{{seatNumber}}" bindinput="onSeatInput" />
-    <button bindtap="searchSeat" loading="{{isSearching}}">搜索</button>
+  <!-- 页面标题 -->
+  <view class="page-title">
+    <text>座位布局图</text>
+    <view class="subtitle">您的桌号已高亮显示</view>
   </view>
 
   <!-- 舞台🌟 -->
@@ -13,7 +14,7 @@
   <!-- 桌号圆圈矩阵 -->
   <view class="table-grid">
     <view wx:for="{{9}}" wx:for-item="row" wx:key="row-{{row}}" class="table-row">
-      <!-- 
+      <!--
         编号顺序说明：
         第一排: 1 2 3 4 5 6
         第二排: 7 8 9 10 11 12
@@ -24,12 +25,16 @@
               wx:for="{{6}}"
               wx:for-item="col"
               wx:key="col-{{col}}"
-              class="table-circle {{selectedTable === (row * 6 + col + 1) ? 'active' : ''}}"
+              class="table-circle {{selectedTable === (row * 6 + col + 1) ? 'active' : ''}} {{userTableNumber === (row * 6 + col + 1) ? 'user-table' : ''}}"
               data-number="{{row * 6 + col + 1}}"
-              bindtap="selectTable"
             >
               <text>{{row * 6 + col + 1}}</text>
       </view>
     </view>
+  </view>
+
+  <!-- 用户桌号信息 -->
+  <view wx:if="{{userTableNumber > 0}}" class="user-table-info">
+    <text>您的桌号：{{userTableNumber}}</text>
   </view>
 </view>
