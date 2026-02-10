@@ -20,9 +20,12 @@ Page({
   /**
    * 生命周期函数--监听页面显示
    */
-  onShow() {
-    // 每次显示页面时重新加载签到状态
-    this.loadCheckInStatus()
+  async onShow() {
+    // 每次显示页面时重新加载签到状态和活动信息
+    await Promise.all([
+      this.loadCheckInStatus(),
+      this.loadEventInfo()
+    ])
   },
 
   /**
@@ -75,8 +78,15 @@ Page({
       })
 
       if (res.result && res.result.success) {
+        // Ensure returned data has expected fields (fallback to defaults)
+        const remote = res.result.data || {}
+        const defaults = this.getDefaultEventInfo()
+        const merged = Object.assign({}, defaults, remote)
+        // If schedule was not provided by backend, keep default schedule
+        if (!remote.schedule) merged.schedule = defaults.schedule
+
         this.setData({
-          eventInfo: res.result.data
+          eventInfo: merged
         })
       } else {
         // 使用默认活动数据（用于测试）
