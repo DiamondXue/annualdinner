@@ -1,0 +1,538 @@
+{"_id": "34014302", "department": "TRADING SOLUTIONS", "name": "Vivid Deng", "staffId": "34014302", "tableNumber": "2"}
+{"_id": "34014369", "department": "INVESTMENT SOLUTIONS", "name": "Ellie Li", "staffId": "34014369", "tableNumber": "3"}
+{"_id": "34014674", "department": "WPS CTO", "name": "Min Xiao", "staffId": "34014674", "tableNumber": "4"}
+{"_id": "34014732", "department": "TRADING SOLUTIONS", "name": "Cong Zhang", "staffId": "34014732", "tableNumber": "5"}
+{"_id": "34029375", "department": "TRADING SOLUTIONS", "name": "Andy Yuan", "staffId": "34029375", "tableNumber": "7"}
+{"_id": "34036008", "department": "DIGITAL SOLUTIONS", "name": "Selina Li", "staffId": "34036008", "tableNumber": "8"}
+{"_id": "34040265", "department": "TRADING SOLUTIONS", "name": "Alvin Lin", "staffId": "34040265", "tableNumber": "9"}
+{"_id": "34051445", "department": "TRADING SOLUTIONS", "name": "Bonson Zheng", "staffId": "34051445", "tableNumber": "10"}
+{"_id": "34051874", "department": "INVESTMENT SOLUTIONS", "name": "Jack Huang", "staffId": "34051874", "tableNumber": "11"}
+{"_id": "34055099", "department": "TRADING SOLUTIONS", "name": "Ruo Chen", "staffId": "34055099", "tableNumber": "12"}
+{"_id": "34065601", "department": "TRADING SOLUTIONS", "name": "Xin Zhang", "staffId": "34065601", "tableNumber": "13"}
+{"_id": "34065643", "department": "DIGITAL SOLUTIONS", "name": "Eugenia Li", "staffId": "34065643", "tableNumber": "14"}
+{"_id": "34065825", "department": "DIGITAL SOLUTIONS", "name": "Jacky Tan", "staffId": "34065825", "tableNumber": "17"}
+{"_id": "34065841", "department": "DATA, REPORTING & ESG SOLNS", "name": "Jason Wen", "staffId": "34065841", "tableNumber": "18"}
+{"_id": "34066328", "department": "WPS CTO", "name": "Steven Chen", "staffId": "34066328", "tableNumber": "19"}
+{"_id": "34068241", "department": "DIGITAL SOLUTIONS", "name": "Susan Li", "staffId": "34068241", "tableNumber": "20"}
+{"_id": "34068308", "department": "DATA, REPORTING & ESG SOLNS", "name": "Thales Luo", "staffId": "34068308", "tableNumber": "21"}
+{"_id": "43165061", "department": "INVESTMENT SOLUTIONS", "name": "Macro Hong", "staffId": "43165061", "tableNumber": "22"}
+{"_id": "43165085", "department": "INVESTMENT SOLUTIONS", "name": "Peter Peng", "staffId": "43165085", "tableNumber": "23"}
+{"_id": "43166998", "department": "WPS CTO", "name": "Samuel Zhang", "staffId": "43166998", "tableNumber": "24"}
+{"_id": "43167006", "department": "WPS CTO", "name": "Susan Lian", "staffId": "43167006", "tableNumber": "25"}
+{"_id": "43167017", "department": "DIGITAL SOLUTIONS", "name": "Crystal Hu", "staffId": "43167017", "tableNumber": "26"}
+{"_id": "43167055", "department": "TRADING SOLUTIONS", "name": "Chris Qi", "staffId": "43167055", "tableNumber": "27"}
+{"_id": "43167056", "department": "DATA, REPORTING & ESG SOLNS", "name": "Aggie Liao", "staffId": "43167056", "tableNumber": "28"}
+{"_id": "43167057", "department": "DATA, REPORTING & ESG SOLNS", "name": "Wolf Zhang", "staffId": "43167057", "tableNumber": "29"}
+{"_id": "43167361", "department": "DATA, REPORTING & ESG SOLNS", "name": "Jim Kuang", "staffId": "43167361", "tableNumber": "30"}
+{"_id": "43167413", "department": "INVESTMENT SOLUTIONS", "name": "Niki Pan", "staffId": "43167413", "tableNumber": "31"}
+{"_id": "43168308", "department": "TRUST", "name": "Jacky Zhong", "staffId": "43168308", "tableNumber": "32"}
+{"_id": "43170460", "department": "DIGITAL SOLUTIONS", "name": "Winland Mai", "staffId": "43170460", "tableNumber": "33"}
+{"_id": "43174528", "department": "TRADING SOLUTIONS", "name": "Paul Zhang", "staffId": "43174528", "tableNumber": "34"}
+{"_id": "43174543", "department": "TRADING SOLUTIONS", "name": "Daniel Jin", "staffId": "43174543", "tableNumber": "35"}
+{"_id": "43176136", "department": "CORE SOLUTIONS", "name": "Chandler He", "staffId": "43176136", "tableNumber": "36"}
+{"_id": "43176169", "department": "WPS CTO", "name": "Ivan Chen", "staffId": "43176169", "tableNumber": "37"}
+{"_id": "43183415", "department": "DIGITAL SOLUTIONS", "name": "Jack Deng", "staffId": "43183415", "tableNumber": "38"}
+{"_id": "43183518", "department": "TRADING SOLUTIONS", "name": "Bob Li", "staffId": "43183518", "tableNumber": "39"}
+{"_id": "43214005", "department": "DATA, REPORTING & ESG SOLNS", "name": "Ryan Liu", "staffId": "43214005", "tableNumber": "40"}
+{"_id": "43214008", "department": "INVESTMENT SOLUTIONS", "name": "Kevin Hong", "staffId": "43214008", "tableNumber": "41"}
+{"_id": "43214756", "department": "ASSET MANAGEMENT TECH", "name": "Chris Liang", "staffId": "43214756", "tableNumber": "42"}
+{"_id": "43216569", "department": "TRADING SOLUTIONS", "name": "Wei Xu", "staffId": "43216569", "tableNumber": "43"}
+{"_id": "43218885", "department": "ASSET MANAGEMENT TECH", "name": "Bruce Ye", "staffId": "43218885", "tableNumber": "44"}
+{"_id": "43227706", "department": "WPS CTO", "name": "Becky Chen", "staffId": "43227706", "tableNumber": "45"}
+{"_id": "43227720", "department": "WPS CTO", "name": "Greeny Chen", "staffId": "43227720", "tableNumber": "46"}
+{"_id": "43228380", "department": "WPS CTO", "name": "Sam Sui", "staffId": "43228380", "tableNumber": "47"}
+{"_id": "43228393", "department": "DIGITAL SOLUTIONS", "name": "Michael Wang", "staffId": "43228393", "tableNumber": "48"}
+{"_id": "43228412", "department": "TRADING SOLUTIONS", "name": "Allen Xie", "staffId": "43228412", "tableNumber": "49"}
+{"_id": "43228433", "department": "WPS CTO", "name": "Barry Qiu", "staffId": "43228433", "tableNumber": "50"}
+{"_id": "43231425", "department": "DATA, REPORTING & ESG SOLNS", "name": "Hunter Tan", "staffId": "43231425", "tableNumber": "51"}
+{"_id": "43233047", "department": "INVESTMENT SOLUTIONS", "name": "Saga Deng", "staffId": "43233047", "tableNumber": "52"}
+{"_id": "43233057", "department": "WPS CTO", "name": "Parkin Deng", "staffId": "43233057", "tableNumber": "53"}
+{"_id": "43234152", "department": "TRADING SOLUTIONS", "name": "Apollo Li", "staffId": "43234152", "tableNumber": "54"}
+{"_id": "43249948", "department": "INVESTMENT SOLUTIONS", "name": "Joe Huang", "staffId": "43249948", "tableNumber": "1"}
+{"_id": "43249961", "department": "DIGITAL SOLUTIONS", "name": "Lance Liang", "staffId": "43249961", "tableNumber": "2"}
+{"_id": "43263687", "department": "ASSET MANAGEMENT TECH", "name": "Michael Feng", "staffId": "43263687", "tableNumber": "3"}
+{"_id": "43285663", "department": "TRADING SOLUTIONS", "name": "John He", "staffId": "43285663", "tableNumber": "4"}
+{"_id": "45082037", "department": "TRADING SOLUTIONS", "name": "Lebin Li", "staffId": "45082037", "tableNumber": "5"}
+{"_id": "43285699", "department": "INVESTMENT SOLUTIONS", "name": "Steven Chen", "staffId": "43285699", "tableNumber": "6"}
+{"_id": "43289967", "department": "DIGITAL SOLUTIONS", "name": "Simon He", "staffId": "43289967", "tableNumber": "7"}
+{"_id": "43295136", "department": "TRADING SOLUTIONS", "name": "Dennis Tang", "staffId": "43295136", "tableNumber": "8"}
+{"_id": "43297444", "department": "DIGITAL SOLUTIONS", "name": "Hong Chen", "staffId": "43297444", "tableNumber": "9"}
+{"_id": "43310534", "department": "TRADING SOLUTIONS", "name": "Human Wang", "staffId": "43310534", "tableNumber": "10"}
+{"_id": "43315484", "department": "TRADING SOLUTIONS", "name": "Zi Huang", "staffId": "43315484", "tableNumber": "11"}
+{"_id": "43326913", "department": "TRADING SOLUTIONS", "name": "Mansha Li", "staffId": "43326913", "tableNumber": "12"}
+{"_id": "43334274", "department": "WPS CTO", "name": "Tony Lu", "staffId": "43334274", "tableNumber": "13"}
+{"_id": "43334290", "department": "TRADING SOLUTIONS", "name": "Roy Luo", "staffId": "43334290", "tableNumber": "14"}
+{"_id": "43334298", "department": "TRADING SOLUTIONS", "name": "Paul Chen", "staffId": "43334298", "tableNumber": "15"}
+{"_id": "43334371", "department": "TRADING SOLUTIONS", "name": "Lindsay Yang", "staffId": "43334371", "tableNumber": "16"}
+{"_id": "43334382", "department": "DIGITAL SOLUTIONS", "name": "Diamond Xue", "staffId": "43334382", "tableNumber": "17"}
+{"_id": "43334616", "department": "TRADING SOLUTIONS", "name": "Tony Cheng", "staffId": "43334616", "tableNumber": "18"}
+{"_id": "43334777", "department": "DIGITAL SOLUTIONS", "name": "Res Liang", "staffId": "43334777", "tableNumber": "19"}
+{"_id": "43335663", "department": "TRADING SOLUTIONS", "name": "Cindy Shen", "staffId": "43335663", "tableNumber": "20"}
+{"_id": "43335810", "department": "WPS CTO", "name": "Edgar Wang", "staffId": "43335810", "tableNumber": "21"}
+{"_id": "43339625", "department": "TRADING SOLUTIONS", "name": "Johnson Wei", "staffId": "43339625", "tableNumber": "22"}
+{"_id": "43339784", "department": "WPS CTO", "name": "Nicole Lao", "staffId": "43339784", "tableNumber": "23"}
+{"_id": "43350904", "department": "DATA, REPORTING & ESG SOLNS", "name": "Gary Liang", "staffId": "43350904", "tableNumber": "24"}
+{"_id": "43356772", "department": "TRADING SOLUTIONS", "name": "Ze Qiu", "staffId": "43356772", "tableNumber": "25"}
+{"_id": "43357141", "department": "TRADING SOLUTIONS", "name": "Alon Li", "staffId": "43357141", "tableNumber": "26"}
+{"_id": "43357643", "department": "DATA, REPORTING & ESG SOLNS", "name": "Iverson Li", "staffId": "43357643", "tableNumber": "27"}
+{"_id": "43359319", "department": "WPS CTO", "name": "Brian Lu", "staffId": "43359319", "tableNumber": "28"}
+{"_id": "43361891", "department": "DIGITAL SOLUTIONS", "name": "Dephne Zeng", "staffId": "43361891", "tableNumber": "29"}
+{"_id": "43368228", "department": "TRADING SOLUTIONS", "name": "Matoku Zeng", "staffId": "43368228", "tableNumber": "30"}
+{"_id": "43374452", "department": "TRADING SOLUTIONS", "name": "Wei Huang", "staffId": "43374452", "tableNumber": "31"}
+{"_id": "43377032", "department": "WPS CTO", "name": "Hilda Yu", "staffId": "43377032", "tableNumber": "32"}
+{"_id": "43380359", "department": "TRADING SOLUTIONS", "name": "Horsy Ma", "staffId": "43380359", "tableNumber": "33"}
+{"_id": "43381246", "department": "TRADING SOLUTIONS", "name": "Leon Long", "staffId": "43381246", "tableNumber": "34"}
+{"_id": "43381355", "department": "WPS CTO", "name": "Adrian Wu", "staffId": "43381355", "tableNumber": "35"}
+{"_id": "43384141", "department": "TRADING SOLUTIONS", "name": "Lin Gui", "staffId": "43384141", "tableNumber": "36"}
+{"_id": "43384167", "department": "TRADING SOLUTIONS", "name": "Sofi Wei", "staffId": "43384167", "tableNumber": "37"}
+{"_id": "43386867", "department": "WPS CTO", "name": "David Liu", "staffId": "43386867", "tableNumber": "38"}
+{"_id": "43398271", "department": "WPS CTO", "name": "January Gan", "staffId": "43398271", "tableNumber": "39"}
+{"_id": "43398277", "department": "TRADING SOLUTIONS", "name": "Eason Tan", "staffId": "43398277", "tableNumber": "40"}
+{"_id": "43402922", "department": "WPS CTO", "name": "Mango Zeng", "staffId": "43402922", "tableNumber": "41"}
+{"_id": "43408867", "department": "TRADING SOLUTIONS", "name": "Samson Su", "staffId": "43408867", "tableNumber": "42"}
+{"_id": "43409113", "department": "TRADING SOLUTIONS", "name": "Yao Tan", "staffId": "43409113", "tableNumber": "43"}
+{"_id": "43409564", "department": "TRADING SOLUTIONS", "name": "Sandy Lai", "staffId": "43409564", "tableNumber": "44"}
+{"_id": "43413384", "department": "TRUST", "name": "Kelvin Huang", "staffId": "43413384", "tableNumber": "45"}
+{"_id": "43415527", "department": "DIGITAL SOLUTIONS", "name": "Joey Xian", "staffId": "43415527", "tableNumber": "46"}
+{"_id": "43416831", "department": "WPS CTO", "name": "Vicky Wu", "staffId": "43416831", "tableNumber": "47"}
+{"_id": "43423710", "department": "ASSET MANAGEMENT TECH", "name": "Ray Zhou", "staffId": "43423710", "tableNumber": "48"}
+{"_id": "43425254", "department": "WPS CTO", "name": "Nathan Luo", "staffId": "43425254", "tableNumber": "49"}
+{"_id": "43425267", "department": "CORE SOLUTIONS", "name": "Hngus Lin", "staffId": "43425267", "tableNumber": "50"}
+{"_id": "43425307", "department": "DIGITAL SOLUTIONS", "name": "Jim Yi", "staffId": "43425307", "tableNumber": "51"}
+{"_id": "43427655", "department": "TRADING SOLUTIONS", "name": "Yippee Huang", "staffId": "43427655", "tableNumber": "52"}
+{"_id": "43428627", "department": "TRADING SOLUTIONS", "name": "Torres Li", "staffId": "43428627", "tableNumber": "53"}
+{"_id": "43430055", "department": "TRADING SOLUTIONS", "name": "Ze Xu", "staffId": "43430055", "tableNumber": "54"}
+{"_id": "43430505", "department": "DIGITAL SOLUTIONS", "name": "Jenny He", "staffId": "43430505", "tableNumber": "1"}
+{"_id": "43431841", "department": "DIGITAL SOLUTIONS", "name": "Vincent Huang", "staffId": "43431841", "tableNumber": "2"}
+{"_id": "43442701", "department": "TRADING SOLUTIONS", "name": "John Chen", "staffId": "43442701", "tableNumber": "3"}
+{"_id": "43445199", "department": "DIGITAL SOLUTIONS", "name": "Novo Li", "staffId": "43445199", "tableNumber": "4"}
+{"_id": "43457731", "department": "INVESTMENT SOLUTIONS", "name": "Kitty Li", "staffId": "43457731", "tableNumber": "5"}
+{"_id": "43457749", "department": "DIGITAL SOLUTIONS", "name": "Edward Xu", "staffId": "43457749", "tableNumber": "6"}
+{"_id": "43465496", "department": "TRADING SOLUTIONS", "name": "Mabel Shao", "staffId": "43465496", "tableNumber": "7"}
+{"_id": "43473408", "department": "TRADING SOLUTIONS", "name": "Kit Zhao", "staffId": "43473408", "tableNumber": "8"}
+{"_id": "43534365", "department": "INVESTMENT SOLUTIONS", "name": "Kony Liu", "staffId": "43534365", "tableNumber": "9"}
+{"_id": "43536973", "department": "WPS CTO", "name": "John Zhang", "staffId": "43536973", "tableNumber": "10"}
+{"_id": "43541259", "department": "ASSET MANAGEMENT TECH", "name": "Ivon Xiong", "staffId": "43541259", "tableNumber": "11"}
+{"_id": "43544083", "department": "ASSET MANAGEMENT TECH", "name": "Metzen Zeng", "staffId": "43544083", "tableNumber": "12"}
+{"_id": "43545515", "department": "WPS CTO", "name": "Alex He", "staffId": "43545515", "tableNumber": "13"}
+{"_id": "43546802", "department": "ASSET MANAGEMENT TECH", "name": "Yue Lin", "staffId": "43546802", "tableNumber": "14"}
+{"_id": "43547206", "department": "DATA, REPORTING & ESG SOLNS", "name": "Wendy Li", "staffId": "43547206", "tableNumber": "15"}
+{"_id": "43553805", "department": "TRADING SOLUTIONS", "name": "Cheng Huang", "staffId": "43553805", "tableNumber": "17"}
+{"_id": "43556022", "department": "TRADING SOLUTIONS", "name": "Sheng Liu", "staffId": "43556022", "tableNumber": "18"}
+{"_id": "43561660", "department": "TRADING SOLUTIONS", "name": "Wei Huang", "staffId": "43561660", "tableNumber": "19"}
+{"_id": "43566018", "department": "WPS CTO", "name": "Tom Qiu", "staffId": "43566018", "tableNumber": "20"}
+{"_id": "43566412", "department": "ASSET MANAGEMENT TECH", "name": "Lei Peng", "staffId": "43566412", "tableNumber": "21"}
+{"_id": "43569351", "department": "INVESTMENT SOLUTIONS", "name": "Max Li", "staffId": "43569351", "tableNumber": "23"}
+{"_id": "43570641", "department": "INVESTMENT SOLUTIONS", "name": "Jaymen Ye", "staffId": "43570641", "tableNumber": "24"}
+{"_id": "43573185", "department": "TRADING SOLUTIONS", "name": "Lishou Guan", "staffId": "43573185", "tableNumber": "25"}
+{"_id": "43573418", "department": "DIGITAL SOLUTIONS", "name": "Peter Lin", "staffId": "43573418", "tableNumber": "26"}
+{"_id": "43573422", "department": "DIGITAL SOLUTIONS", "name": "Ronald Kang", "staffId": "43573422", "tableNumber": "27"}
+{"_id": "43576260", "department": "TRADING SOLUTIONS", "name": "Ben Feng", "staffId": "43576260", "tableNumber": "28"}
+{"_id": "43580167", "department": "TRADING SOLUTIONS", "name": "Kevin Huang", "staffId": "43580167", "tableNumber": "29"}
+{"_id": "43581510", "department": "ASSET MANAGEMENT TECH", "name": "Ryan Xu", "staffId": "43581510", "tableNumber": "30"}
+{"_id": "43584967", "department": "TRADING SOLUTIONS", "name": "Alan Nie", "staffId": "43584967", "tableNumber": "31"}
+{"_id": "43593022", "department": "TRADING SOLUTIONS", "name": "Sandy Wang", "staffId": "43593022", "tableNumber": "32"}
+{"_id": "43596078", "department": "INVESTMENT SOLUTIONS", "name": "Nicole Zhong", "staffId": "43596078", "tableNumber": "33"}
+{"_id": "43597771", "department": "INVESTMENT SOLUTIONS", "name": "Koen Liu", "staffId": "43597771", "tableNumber": "34"}
+{"_id": "43599013", "department": "DIGITAL SOLUTIONS", "name": "Ben Yan", "staffId": "43599013", "tableNumber": "35"}
+{"_id": "43601075", "department": "TRADING SOLUTIONS", "name": "April Ye", "staffId": "43601075", "tableNumber": "36"}
+{"_id": "43601094", "department": "ASSET MANAGEMENT TECH", "name": "Albert Wu", "staffId": "43601094", "tableNumber": "37"}
+{"_id": "43601176", "department": "WPS CTO", "name": "Leo Liu", "staffId": "43601176", "tableNumber": "38"}
+{"_id": "43601907", "department": "DIGITAL SOLUTIONS", "name": "Jason Chen", "staffId": "43601907", "tableNumber": "39"}
+{"_id": "43602231", "department": "DIGITAL SOLUTIONS", "name": "Barry Li", "staffId": "43602231", "tableNumber": "40"}
+{"_id": "43604841", "department": "WPS CTO", "name": "Wing Xie", "staffId": "43604841", "tableNumber": "41"}
+{"_id": "43605837", "department": "TRADING SOLUTIONS", "name": "Ken He", "staffId": "43605837", "tableNumber": "42"}
+{"_id": "43605839", "department": "DIGITAL SOLUTIONS", "name": "Ken Ou", "staffId": "43605839", "tableNumber": "43"}
+{"_id": "43607118", "department": "TRADING SOLUTIONS", "name": "Grace Li", "staffId": "43607118", "tableNumber": "44"}
+{"_id": "43607707", "department": "DATA, REPORTING & ESG SOLNS", "name": "Ken Wei", "staffId": "43607707", "tableNumber": "45"}
+{"_id": "43608221", "department": "DIGITAL SOLUTIONS", "name": "Alex Huang", "staffId": "43608221", "tableNumber": "46"}
+{"_id": "43608230", "department": "TRADING SOLUTIONS", "name": "Solar Chen", "staffId": "43608230", "tableNumber": "47"}
+{"_id": "43611032", "department": "TRADING SOLUTIONS", "name": "Joy Liu", "staffId": "43611032", "tableNumber": "48"}
+{"_id": "43612214", "department": "WPS CTO", "name": "Larsson Qi", "staffId": "43612214", "tableNumber": "49"}
+{"_id": "43612918", "department": "DIGITAL SOLUTIONS", "name": "Jack Zhao", "staffId": "43612918", "tableNumber": "50"}
+{"_id": "43612919", "department": "DIGITAL SOLUTIONS", "name": "Jacky Jiang", "staffId": "43612919", "tableNumber": "51"}
+{"_id": "43614030", "department": "INVESTMENT SOLUTIONS", "name": "Eliz Li", "staffId": "43614030", "tableNumber": "52"}
+{"_id": "43617705", "department": "DIGITAL SOLUTIONS", "name": "Mini Hu", "staffId": "43617705", "tableNumber": "53"}
+{"_id": "43619249", "department": "WPS CTO", "name": "Cynthia Chen", "staffId": "43619249", "tableNumber": "54"}
+{"_id": "43631229", "department": "WPS CTO", "name": "Lucia Zhu", "staffId": "43631229", "tableNumber": "1"}
+{"_id": "43632528", "department": "TRADING SOLUTIONS", "name": "Jason He", "staffId": "43632528", "tableNumber": "2"}
+{"_id": "43633725", "department": "INVESTMENT SOLUTIONS", "name": "Killy Li", "staffId": "43633725", "tableNumber": "3"}
+{"_id": "43635946", "department": "TRADING SOLUTIONS", "name": "Tait Tan", "staffId": "43635946", "tableNumber": "4"}
+{"_id": "43637072", "department": "TRUST", "name": "Simon Mai", "staffId": "43637072", "tableNumber": "5"}
+{"_id": "43637088", "department": "TRADING SOLUTIONS", "name": "Qing Yu", "staffId": "43637088", "tableNumber": "6"}
+{"_id": "43637706", "department": "DIGITAL SOLUTIONS", "name": "Ricky Li", "staffId": "43637706", "tableNumber": "7"}
+{"_id": "43640273", "department": "TRADING SOLUTIONS", "name": "Davis Tang", "staffId": "43640273", "tableNumber": "8"}
+{"_id": "43646119", "department": "DIGITAL SOLUTIONS", "name": "Ray Huang", "staffId": "43646119", "tableNumber": "9"}
+{"_id": "43649175", "department": "DIGITAL SOLUTIONS", "name": "Andrew Ding", "staffId": "43649175", "tableNumber": "10"}
+{"_id": "43653227", "department": "TRUST", "name": "Esther Cui", "staffId": "43653227", "tableNumber": "11"}
+{"_id": "43662935", "department": "TRUST", "name": "Leo Liao", "staffId": "43662935", "tableNumber": "13"}
+{"_id": "43663760", "department": "WPS CTO", "name": "Derek Liu", "staffId": "43663760", "tableNumber": "14"}
+{"_id": "43664572", "department": "DIGITAL SOLUTIONS", "name": "Kay Xie", "staffId": "43664572", "tableNumber": "15"}
+{"_id": "43677057", "department": "TRADING SOLUTIONS", "name": "Ross Liang", "staffId": "43677057", "tableNumber": "16"}
+{"_id": "43680346", "department": "TRADING SOLUTIONS", "name": "Wyman Liang", "staffId": "43680346", "tableNumber": "17"}
+{"_id": "43680354", "department": "DATA, REPORTING & ESG SOLNS", "name": "Alex He", "staffId": "43680354", "tableNumber": "18"}
+{"_id": "43682407", "department": "INVESTMENT SOLUTIONS", "name": "Selina Shi", "staffId": "43682407", "tableNumber": "19"}
+{"_id": "43682932", "department": "WPS CTO", "name": "Crystal Wang", "staffId": "43682932", "tableNumber": "20"}
+{"_id": "43685020", "department": "INVESTMENT SOLUTIONS", "name": "Coco Huang", "staffId": "43685020", "tableNumber": "21"}
+{"_id": "43687301", "department": "DIGITAL SOLUTIONS", "name": "Lasia Chen", "staffId": "43687301", "tableNumber": "22"}
+{"_id": "43689511", "department": "WPS CTO", "name": "Leo Li", "staffId": "43689511", "tableNumber": "23"}
+{"_id": "43692224", "department": "WPS CTO", "name": "Steve Chen", "staffId": "43692224", "tableNumber": "24"}
+{"_id": "43695783", "department": "WPS CTO", "name": "Tao Huang", "staffId": "43695783", "tableNumber": "26"}
+{"_id": "43696821", "department": "TRADING SOLUTIONS", "name": "Jessonly Li", "staffId": "43696821", "tableNumber": "27"}
+{"_id": "43696822", "department": "DIGITAL SOLUTIONS", "name": "Allen Liang", "staffId": "43696822", "tableNumber": "28"}
+{"_id": "43702875", "department": "DIGITAL SOLUTIONS", "name": "Lisa Zheng", "staffId": "43702875", "tableNumber": "30"}
+{"_id": "43702880", "department": "TRADING SOLUTIONS", "name": "Lina Zou", "staffId": "43702880", "tableNumber": "31"}
+{"_id": "43702892", "department": "WPS CTO", "name": "Ross Xie", "staffId": "43702892", "tableNumber": "32"}
+{"_id": "43703563", "department": "WPS CTO", "name": "Tony Guan", "staffId": "43703563", "tableNumber": "33"}
+{"_id": "43706255", "department": "INVESTMENT SOLUTIONS", "name": "Coey Guo", "staffId": "43706255", "tableNumber": "34"}
+{"_id": "43708507", "department": "INVESTMENT SOLUTIONS", "name": "Horace Liu", "staffId": "43708507", "tableNumber": "35"}
+{"_id": "43709353", "department": "INVESTMENT SOLUTIONS", "name": "Ivy Wu", "staffId": "43709353", "tableNumber": "36"}
+{"_id": "43717257", "department": "EMEA", "name": "Ellen Lei", "staffId": "43717257", "tableNumber": "38"}
+{"_id": "43720655", "department": "DIGITAL SOLUTIONS", "name": "Zhi Xu", "staffId": "43720655", "tableNumber": "39"}
+{"_id": "43721808", "department": "ASSET MANAGEMENT TECH", "name": "Lily Bai", "staffId": "43721808", "tableNumber": "40"}
+{"_id": "43723097", "department": "ASSET MANAGEMENT TECH", "name": "Tracky Zeng", "staffId": "43723097", "tableNumber": "41"}
+{"_id": "43724870", "department": "TRADING SOLUTIONS", "name": "Jacky Liang", "staffId": "43724870", "tableNumber": "42"}
+{"_id": "43726070", "department": "TRUST", "name": "Elise Liu", "staffId": "43726070", "tableNumber": "43"}
+{"_id": "43728629", "department": "INVESTMENT SOLUTIONS", "name": "Tim Chen", "staffId": "43728629", "tableNumber": "44"}
+{"_id": "43731938", "department": "TRADING SOLUTIONS", "name": "Mario Huang", "staffId": "43731938", "tableNumber": "45"}
+{"_id": "43732211", "department": "TRADING SOLUTIONS", "name": "Jackman Deng", "staffId": "43732211", "tableNumber": "46"}
+{"_id": "43733299", "department": "DIGITAL SOLUTIONS", "name": "Don Lu", "staffId": "43733299", "tableNumber": "47"}
+{"_id": "43757919", "department": "ASSET MANAGEMENT TECH", "name": "Kelvin Wang", "staffId": "43757919", "tableNumber": "48"}
+{"_id": "43764041", "department": "DIGITAL SOLUTIONS", "name": "Xiuya He", "staffId": "43764041", "tableNumber": "49"}
+{"_id": "43764042", "department": "WPS CTO", "name": "Vanessa Liu", "staffId": "43764042", "tableNumber": "50"}
+{"_id": "43784656", "department": "DIGITAL SOLUTIONS", "name": "Zhi Li", "staffId": "43784656", "tableNumber": "51"}
+{"_id": "43789596", "department": "ASSET MANAGEMENT TECH", "name": "Yu Liang", "staffId": "43789596", "tableNumber": "52"}
+{"_id": "43792328", "department": "WPS CTO", "name": "Kenny Wang", "staffId": "43792328", "tableNumber": "54"}
+{"_id": "43796829", "department": "WPS CTO", "name": "Ray Lei", "staffId": "43796829", "tableNumber": "1"}
+{"_id": "43801032", "department": "DIGITAL SOLUTIONS", "name": "Ada Huang", "staffId": "43801032", "tableNumber": "2"}
+{"_id": "43805864", "department": "TRADING SOLUTIONS", "name": "Hedia Liu", "staffId": "43805864", "tableNumber": "3"}
+{"_id": "43839700", "department": "ASSET MANAGEMENT TECH", "name": "Long Yuan", "staffId": "43839700", "tableNumber": "4"}
+{"_id": "43843009", "department": "DIGITAL SOLUTIONS", "name": "Vincent Guo", "staffId": "43843009", "tableNumber": "5"}
+{"_id": "43845730", "department": "DIGITAL SOLUTIONS", "name": "Ze Chen", "staffId": "43845730", "tableNumber": "6"}
+{"_id": "43845731", "department": "INVESTMENT SOLUTIONS", "name": "Zhi Tian", "staffId": "43845731", "tableNumber": "7"}
+{"_id": "43852188", "department": "TRADING SOLUTIONS", "name": "Hansen Chen", "staffId": "43852188", "tableNumber": "8"}
+{"_id": "43853307", "department": "WPS CTO", "name": "Paul Xian", "staffId": "43853307", "tableNumber": "9"}
+{"_id": "43854893", "department": "TRADING SOLUTIONS", "name": "Jie Fang", "staffId": "43854893", "tableNumber": "10"}
+{"_id": "43861524", "department": "WPS CTO", "name": "Phone Li", "staffId": "43861524", "tableNumber": "11"}
+{"_id": "43867766", "department": "TRADING SOLUTIONS", "name": "Ling Liang", "staffId": "43867766", "tableNumber": "12"}
+{"_id": "43867875", "department": "ASSET MANAGEMENT TECH", "name": "Jay Zhou", "staffId": "43867875", "tableNumber": "13"}
+{"_id": "43867904", "department": "ASSET MANAGEMENT TECH", "name": "Jia Lu", "staffId": "43867904", "tableNumber": "14"}
+{"_id": "43885171", "department": "ASSET MANAGEMENT TECH", "name": "Chun Zhu", "staffId": "43885171", "tableNumber": "15"}
+{"_id": "43888418", "department": "TRADING SOLUTIONS", "name": "Jie Yan", "staffId": "43888418", "tableNumber": "16"}
+{"_id": "43889580", "department": "TRADING SOLUTIONS", "name": "Johnny He", "staffId": "43889580", "tableNumber": "17"}
+{"_id": "43891408", "department": "ASSET MANAGEMENT TECH", "name": "Wen Wu", "staffId": "43891408", "tableNumber": "18"}
+{"_id": "43897130", "department": "WPS CTO", "name": "Heather Qiu", "staffId": "43897130", "tableNumber": "19"}
+{"_id": "43903044", "department": "INVESTMENT SOLUTIONS", "name": "Xin Zhao", "staffId": "43903044", "tableNumber": "20"}
+{"_id": "43907580", "department": "ASSET MANAGEMENT TECH", "name": "Jia Zhang", "staffId": "43907580", "tableNumber": "22"}
+{"_id": "43915579", "department": "DIGITAL SOLUTIONS", "name": "William Chen", "staffId": "43915579", "tableNumber": "23"}
+{"_id": "43926117", "department": "INVESTMENT SOLUTIONS", "name": "Barry XU", "staffId": "43926117", "tableNumber": "24"}
+{"_id": "43927794", "department": "TRUST", "name": "Elena Xie", "staffId": "43927794", "tableNumber": "25"}
+{"_id": "43930998", "department": "DIGITAL SOLUTIONS", "name": "Paulo Xu", "staffId": "43930998", "tableNumber": "26"}
+{"_id": "43937037", "department": "TRADING SOLUTIONS", "name": "Nick Lai", "staffId": "43937037", "tableNumber": "27"}
+{"_id": "43937038", "department": "ASSET MANAGEMENT TECH", "name": "Patrick Li", "staffId": "43937038", "tableNumber": "28"}
+{"_id": "43939092", "department": "ASSET MANAGEMENT TECH", "name": "Yuan Li", "staffId": "43939092", "tableNumber": "29"}
+{"_id": "43952769", "department": "ASSET MANAGEMENT TECH", "name": "Wonna Deng", "staffId": "43952769", "tableNumber": "30"}
+{"_id": "43955584", "department": "DATA, REPORTING & ESG SOLNS", "name": "Jane Wang", "staffId": "43955584", "tableNumber": "31"}
+{"_id": "43959541", "department": "TRADING SOLUTIONS", "name": "Carlos Chen", "staffId": "43959541", "tableNumber": "32"}
+{"_id": "43963160", "department": "ASSET MANAGEMENT TECH", "name": "Zhong Lin", "staffId": "43963160", "tableNumber": "33"}
+{"_id": "43965972", "department": "TRADING SOLUTIONS", "name": "Mandy Lu", "staffId": "43965972", "tableNumber": "34"}
+{"_id": "43966226", "department": "INVESTMENT SOLUTIONS", "name": "Carson Xiao", "staffId": "43966226", "tableNumber": "35"}
+{"_id": "43968909", "department": "DIGITAL SOLUTIONS", "name": "Nikita Li", "staffId": "43968909", "tableNumber": "36"}
+{"_id": "43970609", "department": "DIGITAL SOLUTIONS", "name": "He Pang", "staffId": "43970609", "tableNumber": "38"}
+{"_id": "43972641", "department": "INVESTMENT SOLUTIONS", "name": "Vincent Huang", "staffId": "43972641", "tableNumber": "39"}
+{"_id": "43975552", "department": "TRADING SOLUTIONS", "name": "Jaben Xia", "staffId": "43975552", "tableNumber": "40"}
+{"_id": "43975870", "department": "WPS CTO", "name": "Sunny Cai", "staffId": "43975870", "tableNumber": "41"}
+{"_id": "43976502", "department": "INVESTMENT SOLUTIONS", "name": "Toby Huang", "staffId": "43976502", "tableNumber": "42"}
+{"_id": "43977067", "department": "DIGITAL SOLUTIONS", "name": "Green Lin", "staffId": "43977067", "tableNumber": "43"}
+{"_id": "43977075", "department": "TRUST", "name": "Kevin Li", "staffId": "43977075", "tableNumber": "44"}
+{"_id": "43978554", "department": "DATA, REPORTING & ESG SOLNS", "name": "Jelly Yu", "staffId": "43978554", "tableNumber": "45"}
+{"_id": "43978812", "department": "WPS CTO", "name": "Moon Zhang", "staffId": "43978812", "tableNumber": "46"}
+{"_id": "43978831", "department": "TRADING SOLUTIONS", "name": "Felix Huang", "staffId": "43978831", "tableNumber": "47"}
+{"_id": "43984721", "department": "DIGITAL SOLUTIONS", "name": "Fredid He", "staffId": "43984721", "tableNumber": "48"}
+{"_id": "43985772", "department": "DIGITAL SOLUTIONS", "name": "Topher Chen", "staffId": "43985772", "tableNumber": "49"}
+{"_id": "43986753", "department": "DIGITAL SOLUTIONS", "name": "Benji Yang", "staffId": "43986753", "tableNumber": "50"}
+{"_id": "43986781", "department": "DIGITAL SOLUTIONS", "name": "Jeffrey Pan", "staffId": "43986781", "tableNumber": "51"}
+{"_id": "43987647", "department": "TRADING SOLUTIONS", "name": "Jayden Li", "staffId": "43987647", "tableNumber": "52"}
+{"_id": "43988390", "department": "DIGITAL SOLUTIONS", "name": "Jenny Chen", "staffId": "43988390", "tableNumber": "53"}
+{"_id": "43991852", "department": "INVESTMENT SOLUTIONS", "name": "Tian Ye", "staffId": "43991852", "tableNumber": "1"}
+{"_id": "43991875", "department": "DIGITAL SOLUTIONS", "name": "Nadia Hu", "staffId": "43991875", "tableNumber": "2"}
+{"_id": "43999048", "department": "ASSET MANAGEMENT TECH", "name": "Li Lin", "staffId": "43999048", "tableNumber": "3"}
+{"_id": "44000056", "department": "WPS CTO", "name": "Sam Gao", "staffId": "44000056", "tableNumber": "4"}
+{"_id": "44000910", "department": "DIGITAL SOLUTIONS", "name": "Xiao Xu", "staffId": "44000910", "tableNumber": "6"}
+{"_id": "44001013", "department": "WPS CTO", "name": "Rachel LV", "staffId": "44001013", "tableNumber": "7"}
+{"_id": "44002808", "department": "TRADING SOLUTIONS", "name": "Yan Huang", "staffId": "44002808", "tableNumber": "8"}
+{"_id": "44002809", "department": "TRUST", "name": "Ze Yang", "staffId": "44002809", "tableNumber": "9"}
+{"_id": "44002812", "department": "TRADING SOLUTIONS", "name": "Zhen Li", "staffId": "44002812", "tableNumber": "10"}
+{"_id": "44006460", "department": "TRADING SOLUTIONS", "name": "Li Liang", "staffId": "44006460", "tableNumber": "11"}
+{"_id": "44006470", "department": "WPS CTO", "name": "Gong Li", "staffId": "44006470", "tableNumber": "12"}
+{"_id": "44006513", "department": "INVESTMENT SOLUTIONS", "name": "Jian Liu", "staffId": "44006513", "tableNumber": "13"}
+{"_id": "44015724", "department": "TRADING SOLUTIONS", "name": "Iven Xu", "staffId": "44015724", "tableNumber": "14"}
+{"_id": "44020911", "department": "TRADING SOLUTIONS", "name": "Leo Li", "staffId": "44020911", "tableNumber": "15"}
+{"_id": "44023028", "department": "TRADING SOLUTIONS", "name": "Alex Tan", "staffId": "44023028", "tableNumber": "16"}
+{"_id": "44023032", "department": "WPS CTO", "name": "De Zhou", "staffId": "44023032", "tableNumber": "17"}
+{"_id": "44037986", "department": "DIGITAL SOLUTIONS", "name": "Tommy Tang", "staffId": "44037986", "tableNumber": "18"}
+{"_id": "44058003", "department": "WPS CTO", "name": "Ryan Wu", "staffId": "44058003", "tableNumber": "19"}
+{"_id": "44077897", "department": "DIGITAL SOLUTIONS", "name": "Michelle Xu", "staffId": "44077897", "tableNumber": "20"}
+{"_id": "44081633", "department": "WPS CTO", "name": "Joe Mai", "staffId": "44081633", "tableNumber": "21"}
+{"_id": "44090125", "department": "WPS CTO", "name": "Gene Jiang", "staffId": "44090125", "tableNumber": "22"}
+{"_id": "44110352", "department": "CORE SOLUTIONS", "name": "Darry Zhu", "staffId": "44110352", "tableNumber": "23"}
+{"_id": "44112314", "department": "DIGITAL SOLUTIONS", "name": "Mark Zhang", "staffId": "44112314", "tableNumber": "24"}
+{"_id": "44120945", "department": "WPS CTO", "name": "Jacky Li", "staffId": "44120945", "tableNumber": "26"}
+{"_id": "44121656", "department": "TRADING SOLUTIONS", "name": "Wave Yan", "staffId": "44121656", "tableNumber": "27"}
+{"_id": "44125556", "department": "TRADING SOLUTIONS", "name": "Knox Cao", "staffId": "44125556", "tableNumber": "28"}
+{"_id": "44129428", "department": "INVESTMENT SOLUTIONS", "name": "Orange Wen", "staffId": "44129428", "tableNumber": "29"}
+{"_id": "44130305", "department": "DIGITAL SOLUTIONS", "name": "Gavin Zeng", "staffId": "44130305", "tableNumber": "30"}
+{"_id": "44132034", "department": "DIGITAL SOLUTIONS", "name": "Sonic Tan", "staffId": "44132034", "tableNumber": "31"}
+{"_id": "44133216", "department": "INVESTMENT SOLUTIONS", "name": "Yun He", "staffId": "44133216", "tableNumber": "32"}
+{"_id": "44137725", "department": "TRADING SOLUTIONS", "name": "Fred Xiao", "staffId": "44137725", "tableNumber": "33"}
+{"_id": "44138817", "department": "TRUST", "name": "Chuijun Zeng", "staffId": "44138817", "tableNumber": "34"}
+{"_id": "45013980", "department": "WPS CTO", "name": "Lulu Lu", "staffId": "45013980", "tableNumber": "35"}
+{"_id": "45014969", "department": "CORE SOLUTIONS", "name": "Derek Mao", "staffId": "45014969", "tableNumber": "36"}
+{"_id": "45015794", "department": "TRADING SOLUTIONS", "name": "Yusuf Hong", "staffId": "45015794", "tableNumber": "37"}
+{"_id": "45020695", "department": "DIGITAL SOLUTIONS", "name": "Roy Tan", "staffId": "45020695", "tableNumber": "38"}
+{"_id": "45022069", "department": "CORE SOLUTIONS", "name": "Ning Su", "staffId": "45022069", "tableNumber": "39"}
+{"_id": "45024790", "department": "TRADING SOLUTIONS", "name": "Xanda Zhan", "staffId": "45024790", "tableNumber": "40"}
+{"_id": "45025774", "department": "DIGITAL SOLUTIONS", "name": "Jump Chen", "staffId": "45025774", "tableNumber": "41"}
+{"_id": "45027047", "department": "INVESTMENT SOLUTIONS", "name": "Krystal Zheng", "staffId": "45027047", "tableNumber": "42"}
+{"_id": "45027127", "department": "WPS CTO", "name": "Cheng Tan", "staffId": "45027127", "tableNumber": "43"}
+{"_id": "45028499", "department": "TRUST", "name": "Gloria Wen", "staffId": "45028499", "tableNumber": "44"}
+{"_id": "45028503", "department": "TRADING SOLUTIONS", "name": "Yu Wu", "staffId": "45028503", "tableNumber": "45"}
+{"_id": "45028798", "department": "WPS CTO", "name": "Kenny Wu", "staffId": "45028798", "tableNumber": "46"}
+{"_id": "45029676", "department": "DIGITAL SOLUTIONS", "name": "Lucia Cai", "staffId": "45029676", "tableNumber": "47"}
+{"_id": "45030044", "department": "DIGITAL SOLUTIONS", "name": "Yobi Yao", "staffId": "45030044", "tableNumber": "48"}
+{"_id": "45035044", "department": "DATA, REPORTING & ESG SOLNS", "name": "Lean Wu", "staffId": "45035044", "tableNumber": "50"}
+{"_id": "45038130", "department": "DIGITAL SOLUTIONS", "name": "Iverson Chan", "staffId": "45038130", "tableNumber": "51"}
+{"_id": "45040345", "department": "TRADING SOLUTIONS", "name": "Vison Fan", "staffId": "45040345", "tableNumber": "52"}
+{"_id": "45041022", "department": "DIGITAL SOLUTIONS", "name": "Kevin Zhong", "staffId": "45041022", "tableNumber": "53"}
+{"_id": "45041426", "department": "DATA, REPORTING & ESG SOLNS", "name": "Sean Wu", "staffId": "45041426", "tableNumber": "54"}
+{"_id": "45041540", "department": "WPS CTO", "name": "Jun Li", "staffId": "45041540", "tableNumber": "1"}
+{"_id": "45042403", "department": "DATA, REPORTING & ESG SOLNS", "name": "Philip Tan", "staffId": "45042403", "tableNumber": "2"}
+{"_id": "45042694", "department": "DIGITAL SOLUTIONS", "name": "Michael Shen", "staffId": "45042694", "tableNumber": "3"}
+{"_id": "45043007", "department": "DIGITAL SOLUTIONS", "name": "Edison Du", "staffId": "45043007", "tableNumber": "4"}
+{"_id": "45043037", "department": "DIGITAL SOLUTIONS", "name": "Tony Yang", "staffId": "45043037", "tableNumber": "5"}
+{"_id": "45043450", "department": "DIGITAL SOLUTIONS", "name": "Fred Long", "staffId": "45043450", "tableNumber": "6"}
+{"_id": "45043670", "department": "WPS CTO", "name": "Taylor Wang", "staffId": "45043670", "tableNumber": "7"}
+{"_id": "45044142", "department": "DIGITAL SOLUTIONS", "name": "Winna Wen", "staffId": "45044142", "tableNumber": "8"}
+{"_id": "45044858", "department": "DIGITAL SOLUTIONS", "name": "Kelly Zhao", "staffId": "45044858", "tableNumber": "9"}
+{"_id": "45046199", "department": "INVESTMENT SOLUTIONS", "name": "Anderson Feng", "staffId": "45046199", "tableNumber": "10"}
+{"_id": "45046248", "department": "DIGITAL SOLUTIONS", "name": "Jun Pang", "staffId": "45046248", "tableNumber": "11"}
+{"_id": "45046827", "department": "TRADING SOLUTIONS", "name": "James Zheng", "staffId": "45046827", "tableNumber": "12"}
+{"_id": "45048516", "department": "DATA, REPORTING & ESG SOLNS", "name": "Lulu Zhou", "staffId": "45048516", "tableNumber": "13"}
+{"_id": "45048666", "department": "ASSET MANAGEMENT TECH", "name": "Wei Pan", "staffId": "45048666", "tableNumber": "14"}
+{"_id": "45048889", "department": "DIGITAL SOLUTIONS", "name": "Evan Li", "staffId": "45048889", "tableNumber": "15"}
+{"_id": "45048938", "department": "WPS CTO", "name": "Bo Wen", "staffId": "45048938", "tableNumber": "16"}
+{"_id": "45050002", "department": "WPS CTO", "name": "Andy Fan", "staffId": "45050002", "tableNumber": "17"}
+{"_id": "45051406", "department": "TRADING SOLUTIONS", "name": "Martin Lu", "staffId": "45051406", "tableNumber": "18"}
+{"_id": "45051415", "department": "TRADING SOLUTIONS", "name": "Vincent Gao", "staffId": "45051415", "tableNumber": "19"}
+{"_id": "45051609", "department": "WPS CTO", "name": "Paul Deng", "staffId": "45051609", "tableNumber": "20"}
+{"_id": "45053157", "department": "DATA, REPORTING & ESG SOLNS", "name": "Maple Hu", "staffId": "45053157", "tableNumber": "21"}
+{"_id": "45054856", "department": "TRADING SOLUTIONS", "name": "Beth Chen", "staffId": "45054856", "tableNumber": "22"}
+{"_id": "45055228", "department": "DIGITAL SOLUTIONS", "name": "Anqi Zhang", "staffId": "45055228", "tableNumber": "24"}
+{"_id": "45056113", "department": "DIGITAL SOLUTIONS", "name": "Carlson Lee", "staffId": "45056113", "tableNumber": "25"}
+{"_id": "45056760", "department": "TRADING SOLUTIONS", "name": "Dan Zhou", "staffId": "45056760", "tableNumber": "26"}
+{"_id": "45056828", "department": "TRADING SOLUTIONS", "name": "Travis Chen", "staffId": "45056828", "tableNumber": "27"}
+{"_id": "45057723", "department": "TRADING SOLUTIONS", "name": "Jin Ou", "staffId": "45057723", "tableNumber": "28"}
+{"_id": "45059282", "department": "TRADING SOLUTIONS", "name": "Amy Yan", "staffId": "45059282", "tableNumber": "29"}
+{"_id": "45059926", "department": "TRADING SOLUTIONS", "name": "Maybach Fang", "staffId": "45059926", "tableNumber": "30"}
+{"_id": "45062100", "department": "TRADING SOLUTIONS", "name": "Kevin Xiong", "staffId": "45062100", "tableNumber": "31"}
+{"_id": "45064225", "department": "ASSET MANAGEMENT TECH", "name": "Gordon Yao", "staffId": "45064225", "tableNumber": "32"}
+{"_id": "45070631", "department": "ASSET MANAGEMENT TECH", "name": "Natalie Zhang", "staffId": "45070631", "tableNumber": "34"}
+{"_id": "45070637", "department": "DIGITAL SOLUTIONS", "name": "Gavin Xiao", "staffId": "45070637", "tableNumber": "35"}
+{"_id": "45072645", "department": "ASSET MANAGEMENT TECH", "name": "Rachel Fang", "staffId": "45072645", "tableNumber": "36"}
+{"_id": "45073879", "department": "INVESTMENT SOLUTIONS", "name": "Lin Zhao", "staffId": "45073879", "tableNumber": "38"}
+{"_id": "45075105", "department": "DIGITAL SOLUTIONS", "name": "Jia Deng", "staffId": "45075105", "tableNumber": "39"}
+{"_id": "45077859", "department": "TRADING SOLUTIONS", "name": "Arthur XU", "staffId": "45077859", "tableNumber": "40"}
+{"_id": "45078747", "department": "DATA, REPORTING & ESG SOLNS", "name": "Wilson Cui", "staffId": "45078747", "tableNumber": "41"}
+{"_id": "45080405", "department": "TRADING SOLUTIONS", "name": "Jaden Xie", "staffId": "45080405", "tableNumber": "42"}
+{"_id": "45082747", "department": "DIGITAL SOLUTIONS", "name": "Enid Shu", "staffId": "45082747", "tableNumber": "43"}
+{"_id": "45094417", "department": "DIGITAL SOLUTIONS", "name": "Tao Ke", "staffId": "45094417", "tableNumber": "44"}
+{"_id": "45094739", "department": "WPS CTO", "name": "Richard Zeng", "staffId": "45094739", "tableNumber": "45"}
+{"_id": "45099483", "department": "ASSET MANAGEMENT TECH", "name": "Nelson Wang", "staffId": "45099483", "tableNumber": "46"}
+{"_id": "45110270", "department": "DATA, REPORTING & ESG SOLNS", "name": "Felix Zhu", "staffId": "45110270", "tableNumber": "47"}
+{"_id": "45110273", "department": "DIGITAL SOLUTIONS", "name": "Sara Zhu", "staffId": "45110273", "tableNumber": "48"}
+{"_id": "45110962", "department": "WPS CTO", "name": "Sam Xuan", "staffId": "45110962", "tableNumber": "49"}
+{"_id": "45111142", "department": "DIGITAL SOLUTIONS", "name": "Nicole Song", "staffId": "45111142", "tableNumber": "50"}
+{"_id": "45111585", "department": "DIGITAL SOLUTIONS", "name": "Ashton Lin", "staffId": "45111585", "tableNumber": "51"}
+{"_id": "45112297", "department": "WPS CTO", "name": "Lina Fan", "staffId": "45112297", "tableNumber": "52"}
+{"_id": "45113917", "department": "INVESTMENT SOLUTIONS", "name": "Hakim Huang", "staffId": "45113917", "tableNumber": "53"}
+{"_id": "45117184", "department": "DIGITAL SOLUTIONS", "name": "Riggs Lv", "staffId": "45117184", "tableNumber": "54"}
+{"_id": "45124317", "department": "TRADING SOLUTIONS", "name": "Tevin Du", "staffId": "45124317", "tableNumber": "1"}
+{"_id": "45124645", "department": "DIGITAL SOLUTIONS", "name": "Lan Ma", "staffId": "45124645", "tableNumber": "2"}
+{"_id": "45124810", "department": "TRADING SOLUTIONS", "name": "Mason Qiao", "staffId": "45124810", "tableNumber": "3"}
+{"_id": "45124816", "department": "DIGITAL SOLUTIONS", "name": "Herry Chen", "staffId": "45124816", "tableNumber": "4"}
+{"_id": "45125235", "department": "TRADING SOLUTIONS", "name": "Huan Chen", "staffId": "45125235", "tableNumber": "5"}
+{"_id": "45125241", "department": "DIGITAL SOLUTIONS", "name": "Allen Cheng", "staffId": "45125241", "tableNumber": "6"}
+{"_id": "45125755", "department": "TRADING SOLUTIONS", "name": "Jacen Chen", "staffId": "45125755", "tableNumber": "7"}
+{"_id": "45125925", "department": "TRADING SOLUTIONS", "name": "Elinor Cai", "staffId": "45125925", "tableNumber": "8"}
+{"_id": "45126234", "department": "TRADING SOLUTIONS", "name": "Wason Li", "staffId": "45126234", "tableNumber": "9"}
+{"_id": "45126424", "department": "WPS CTO", "name": "Joshua Chen", "staffId": "45126424", "tableNumber": "10"}
+{"_id": "45127087", "department": "TRADING SOLUTIONS", "name": "David Lin", "staffId": "45127087", "tableNumber": "11"}
+{"_id": "45127103", "department": "DIGITAL SOLUTIONS", "name": "City Liu", "staffId": "45127103", "tableNumber": "12"}
+{"_id": "45127832", "department": "ASSET MANAGEMENT TECH", "name": "Jane Chen", "staffId": "45127832", "tableNumber": "13"}
+{"_id": "45130831", "department": "TRADING SOLUTIONS", "name": "Sherry Feng", "staffId": "45130831", "tableNumber": "14"}
+{"_id": "45132001", "department": "TRADING SOLUTIONS", "name": "You Zhou", "staffId": "45132001", "tableNumber": "15"}
+{"_id": "45133198", "department": "TRADING SOLUTIONS", "name": "Carmen Feng", "staffId": "45133198", "tableNumber": "16"}
+{"_id": "45136872", "department": "DATA, REPORTING & ESG SOLNS", "name": "Evan Zhang", "staffId": "45136872", "tableNumber": "17"}
+{"_id": "45137652", "department": "WPS CTO", "name": "Greg Chen", "staffId": "45137652", "tableNumber": "18"}
+{"_id": "45137761", "department": "TRADING SOLUTIONS", "name": "Shona Li", "staffId": "45137761", "tableNumber": "19"}
+{"_id": "45139320", "department": "INVESTMENT SOLUTIONS", "name": "Mercury Xu", "staffId": "45139320", "tableNumber": "20"}
+{"_id": "45139896", "department": "WPS CTO", "name": "Bosco Huang", "staffId": "45139896", "tableNumber": "21"}
+{"_id": "45140308", "department": "TRADING SOLUTIONS", "name": "Vicky Liu", "staffId": "45140308", "tableNumber": "22"}
+{"_id": "45143205", "department": "DIGITAL SOLUTIONS", "name": "Kary Huang", "staffId": "45143205", "tableNumber": "23"}
+{"_id": "45143286", "department": "TRADING SOLUTIONS", "name": "Sam Wang", "staffId": "45143286", "tableNumber": "24"}
+{"_id": "45143453", "department": "WPS CTO", "name": "Alice Tang", "staffId": "45143453", "tableNumber": "25"}
+{"_id": "45144471", "department": "DIGITAL SOLUTIONS", "name": "Hal Li", "staffId": "45144471", "tableNumber": "26"}
+{"_id": "45148447", "department": "DATA, REPORTING & ESG SOLNS", "name": "Qian Chen", "staffId": "45148447", "tableNumber": "27"}
+{"_id": "45149316", "department": "DIGITAL SOLUTIONS", "name": "Ben LV", "staffId": "45149316", "tableNumber": "28"}
+{"_id": "45149553", "department": "TRADING SOLUTIONS", "name": "Cooper Li", "staffId": "45149553", "tableNumber": "29"}
+{"_id": "45149579", "department": "INVESTMENT SOLUTIONS", "name": "John Guo", "staffId": "45149579", "tableNumber": "30"}
+{"_id": "45149584", "department": "DIGITAL SOLUTIONS", "name": "Sam Liao", "staffId": "45149584", "tableNumber": "31"}
+{"_id": "45151263", "department": "TRADING SOLUTIONS", "name": "Song Cai", "staffId": "45151263", "tableNumber": "32"}
+{"_id": "45151555", "department": "INVESTMENT SOLUTIONS", "name": "Yolanda Feng", "staffId": "45151555", "tableNumber": "33"}
+{"_id": "45152156", "department": "TRADING SOLUTIONS", "name": "Kenton Huang", "staffId": "45152156", "tableNumber": "34"}
+{"_id": "45153423", "department": "DIGITAL SOLUTIONS", "name": "Chloe Zhang", "staffId": "45153423", "tableNumber": "35"}
+{"_id": "45153950", "department": "TRADING SOLUTIONS", "name": "Benson Chen", "staffId": "45153950", "tableNumber": "36"}
+{"_id": "45154297", "department": "WPS CTO", "name": "Shuping Chen", "staffId": "45154297", "tableNumber": "37"}
+{"_id": "45154456", "department": "DIGITAL SOLUTIONS", "name": "Lam Gao", "staffId": "45154456", "tableNumber": "38"}
+{"_id": "45155758", "department": "TRADING SOLUTIONS", "name": "Jeremy Luo", "staffId": "45155758", "tableNumber": "39"}
+{"_id": "45156000", "department": "TRADING SOLUTIONS", "name": "Bruce Ou", "staffId": "45156000", "tableNumber": "40"}
+{"_id": "45156143", "department": "DIGITAL SOLUTIONS", "name": "Sunny Wang", "staffId": "45156143", "tableNumber": "41"}
+{"_id": "45156159", "department": "TRADING SOLUTIONS", "name": "Daniel Xin", "staffId": "45156159", "tableNumber": "42"}
+{"_id": "45156192", "department": "TRADING SOLUTIONS", "name": "Amy Huang", "staffId": "45156192", "tableNumber": "43"}
+{"_id": "45156869", "department": "INVESTMENT SOLUTIONS", "name": "Alfred Chen", "staffId": "45156869", "tableNumber": "44"}
+{"_id": "45156889", "department": "DIGITAL SOLUTIONS", "name": "George Zhu", "staffId": "45156889", "tableNumber": "45"}
+{"_id": "45156912", "department": "TRADING SOLUTIONS", "name": "Jin Liao", "staffId": "45156912", "tableNumber": "46"}
+{"_id": "45156914", "department": "TRADING SOLUTIONS", "name": "Ryan He", "staffId": "45156914", "tableNumber": "47"}
+{"_id": "45156949", "department": "DIGITAL SOLUTIONS", "name": "Jim Jiang", "staffId": "45156949", "tableNumber": "48"}
+{"_id": "45157600", "department": "TRADING SOLUTIONS", "name": "Bob Du", "staffId": "45157600", "tableNumber": "49"}
+{"_id": "45157663", "department": "TRADING SOLUTIONS", "name": "Ethan Yao", "staffId": "45157663", "tableNumber": "50"}
+{"_id": "45158064", "department": "TRADING SOLUTIONS", "name": "Wade Lin", "staffId": "45158064", "tableNumber": "51"}
+{"_id": "45158178", "department": "DATA, REPORTING & ESG SOLNS", "name": "Chris Liang", "staffId": "45158178", "tableNumber": "52"}
+{"_id": "45158780", "department": "TRADING SOLUTIONS", "name": "Charlin Pan", "staffId": "45158780", "tableNumber": "53"}
+{"_id": "45159829", "department": "DIGITAL SOLUTIONS", "name": "George Wang", "staffId": "45159829", "tableNumber": "54"}
+{"_id": "45159862", "department": "WPS CTO", "name": "Eno Li", "staffId": "45159862", "tableNumber": "1"}
+{"_id": "45160278", "department": "TRADING SOLUTIONS", "name": "Eason Zhou", "staffId": "45160278", "tableNumber": "2"}
+{"_id": "45160319", "department": "TRADING SOLUTIONS", "name": "Felix Chen", "staffId": "45160319", "tableNumber": "3"}
+{"_id": "45160887", "department": "TRADING SOLUTIONS", "name": "Young Yang", "staffId": "45160887", "tableNumber": "4"}
+{"_id": "45161877", "department": "TRADING SOLUTIONS", "name": "Desmond Dai", "staffId": "45161877", "tableNumber": "5"}
+{"_id": "45162477", "department": "TRADING SOLUTIONS", "name": "Luo Lu", "staffId": "45162477", "tableNumber": "6"}
+{"_id": "45162511", "department": "TRADING SOLUTIONS", "name": "Qiao Xiang", "staffId": "45162511", "tableNumber": "8"}
+{"_id": "45162541", "department": "INVESTMENT SOLUTIONS", "name": "Jerry Li", "staffId": "45162541", "tableNumber": "9"}
+{"_id": "45163453", "department": "TRADING SOLUTIONS", "name": "Tom Zung", "staffId": "45163453", "tableNumber": "10"}
+{"_id": "45163643", "department": "TRADING SOLUTIONS", "name": "Jia Mai", "staffId": "45163643", "tableNumber": "11"}
+{"_id": "45164095", "department": "INVESTMENT SOLUTIONS", "name": "Dylan Liu", "staffId": "45164095", "tableNumber": "12"}
+{"_id": "45164161", "department": "TRADING SOLUTIONS", "name": "Jim Chen", "staffId": "45164161", "tableNumber": "14"}
+{"_id": "45164571", "department": "TRADING SOLUTIONS", "name": "Jerry Liao", "staffId": "45164571", "tableNumber": "15"}
+{"_id": "45164900", "department": "DIGITAL SOLUTIONS", "name": "Davis Qiu", "staffId": "45164900", "tableNumber": "16"}
+{"_id": "45165495", "department": "DATA, REPORTING & ESG SOLNS", "name": "Calvin Ye", "staffId": "45165495", "tableNumber": "17"}
+{"_id": "45166528", "department": "WPS CTO", "name": "Garry He", "staffId": "45166528", "tableNumber": "19"}
+{"_id": "45166769", "department": "DATA, REPORTING & ESG SOLNS", "name": "Hai Yuan", "staffId": "45166769", "tableNumber": "20"}
+{"_id": "45167079", "department": "INVESTMENT SOLUTIONS", "name": "Jia Wu", "staffId": "45167079", "tableNumber": "21"}
+{"_id": "45168097", "department": "TRADING SOLUTIONS", "name": "Devon Liao", "staffId": "45168097", "tableNumber": "22"}
+{"_id": "45168140", "department": "DIGITAL SOLUTIONS", "name": "David Li", "staffId": "45168140", "tableNumber": "23"}
+{"_id": "45168778", "department": "DIGITAL SOLUTIONS", "name": "De Zhang", "staffId": "45168778", "tableNumber": "24"}
+{"_id": "45169514", "department": "TRADING SOLUTIONS", "name": "Mark Su", "staffId": "45169514", "tableNumber": "25"}
+{"_id": "45170379", "department": "INVESTMENT SOLUTIONS", "name": "Cai Chen", "staffId": "45170379", "tableNumber": "26"}
+{"_id": "45171507", "department": "DIGITAL SOLUTIONS", "name": "Rury Chen", "staffId": "45171507", "tableNumber": "27"}
+{"_id": "45173313", "department": "DIGITAL SOLUTIONS", "name": "Jie Zhou", "staffId": "45173313", "tableNumber": "28"}
+{"_id": "45173331", "department": "TRADING SOLUTIONS", "name": "Alex Ling", "staffId": "45173331", "tableNumber": "29"}
+{"_id": "45173367", "department": "INVESTMENT SOLUTIONS", "name": "Ray Luo", "staffId": "45173367", "tableNumber": "30"}
+{"_id": "45173739", "department": "DIGITAL SOLUTIONS", "name": "Ryan Zhong", "staffId": "45173739", "tableNumber": "31"}
+{"_id": "45173741", "department": "DIGITAL SOLUTIONS", "name": "Deng He", "staffId": "45173741", "tableNumber": "32"}
+{"_id": "45176239", "department": "TRADING SOLUTIONS", "name": "Jia Zhu", "staffId": "45176239", "tableNumber": "33"}
+{"_id": "45178359", "department": "DIGITAL SOLUTIONS", "name": "Sally Zhang", "staffId": "45178359", "tableNumber": "34"}
+{"_id": "45180715", "department": "TRADING SOLUTIONS", "name": "Lawson Lai", "staffId": "45180715", "tableNumber": "36"}
+{"_id": "45181108", "department": "TRADING SOLUTIONS", "name": "William Lin", "staffId": "45181108", "tableNumber": "37"}
+{"_id": "45181416", "department": "TRADING SOLUTIONS", "name": "Gabby He", "staffId": "45181416", "tableNumber": "38"}
+{"_id": "45181664", "department": "TRADING SOLUTIONS", "name": "Vincent Mai", "staffId": "45181664", "tableNumber": "39"}
+{"_id": "45181665", "department": "INVESTMENT SOLUTIONS", "name": "Billy Liu", "staffId": "45181665", "tableNumber": "40"}
+{"_id": "45182902", "department": "DIGITAL SOLUTIONS", "name": "Fanklin Lin", "staffId": "45182902", "tableNumber": "42"}
+{"_id": "45184599", "department": "TRADING SOLUTIONS", "name": "Lucien Zheng", "staffId": "45184599", "tableNumber": "43"}
+{"_id": "45184601", "department": "DIGITAL SOLUTIONS", "name": "Jamie Zeng", "staffId": "45184601", "tableNumber": "44"}
+{"_id": "45184658", "department": "WPS CTO", "name": "Lyla Luo", "staffId": "45184658", "tableNumber": "45"}
+{"_id": "45184912", "department": "WPS CTO", "name": "Carvin Yu", "staffId": "45184912", "tableNumber": "46"}
+{"_id": "45185262", "department": "DIGITAL SOLUTIONS", "name": "Ding Dong", "staffId": "45185262", "tableNumber": "48"}
+{"_id": "45186232", "department": "WPS CTO", "name": "Cassiel Luo", "staffId": "45186232", "tableNumber": "49"}
+{"_id": "45188093", "department": "TECHNOLOGY SOLUTIONS", "name": "Dora Weng", "staffId": "45188093", "tableNumber": "50"}
+{"_id": "45189057", "department": "INVESTMENT SOLUTIONS", "name": "Jam Chen", "staffId": "45189057", "tableNumber": "51"}
+{"_id": "45189077", "department": "DATA, REPORTING & ESG SOLNS", "name": "Jamky Zhang", "staffId": "45189077", "tableNumber": "52"}
+{"_id": "45189675", "department": "TRADING SOLUTIONS", "name": "Hong Wei", "staffId": "45189675", "tableNumber": "53"}
+{"_id": "45189778", "department": "INVESTMENT SOLUTIONS", "name": "Gavin Zhu", "staffId": "45189778", "tableNumber": "54"}
+{"_id": "45190082", "department": "TRADING SOLUTIONS", "name": "Joako Feng", "staffId": "45190082", "tableNumber": "1"}
+{"_id": "45191166", "department": "DIGITAL SOLUTIONS", "name": "Wendy Zhu", "staffId": "45191166", "tableNumber": "2"}
+{"_id": "45195952", "department": "TRADING SOLUTIONS", "name": "Esther Zeng", "staffId": "45195952", "tableNumber": "3"}
+{"_id": "45196445", "department": "DIGITAL SOLUTIONS", "name": "Henry Zhang", "staffId": "45196445", "tableNumber": "4"}
+{"_id": "45197088", "department": "DIGITAL SOLUTIONS", "name": "Eugene Law", "staffId": "45197088", "tableNumber": "5"}
+{"_id": "45199968", "department": "DATA, REPORTING & ESG SOLNS", "name": "Yami Bai", "staffId": "45199968", "tableNumber": "6"}
+{"_id": "45199986", "department": "ASSET MANAGEMENT TECH", "name": "Zieman Huang", "staffId": "45199986", "tableNumber": "7"}
+{"_id": "45200316", "department": "DIGITAL SOLUTIONS", "name": "John Chen", "staffId": "45200316", "tableNumber": "8"}
+{"_id": "45201098", "department": "TRADING SOLUTIONS", "name": "Ayton He", "staffId": "45201098", "tableNumber": "9"}
+{"_id": "45204158", "department": "ASSET MANAGEMENT TECH", "name": "Ken Cao", "staffId": "45204158", "tableNumber": "10"}
+{"_id": "45205603", "department": "WPS CTO", "name": "Jerry Zhou", "staffId": "45205603", "tableNumber": "11"}
+{"_id": "45211802", "department": "TRADING SOLUTIONS", "name": "Griffin Mai", "staffId": "45211802", "tableNumber": "13"}
+{"_id": "45225011", "department": "INVESTMENT SOLUTIONS", "name": "Jerry Zeng", "staffId": "45225011", "tableNumber": "14"}
+{"_id": "45244712", "department": "WPS CTO", "name": "Kenway Lin", "staffId": "45244712", "tableNumber": "15"}
+{"_id": "45247932", "department": "DATA, REPORTING & ESG SOLNS", "name": "Renny He", "staffId": "45247932", "tableNumber": "16"}
+{"_id": "45249301", "department": "TRADING SOLUTIONS", "name": "Weibin Zheng", "staffId": "45249301", "tableNumber": "17"}
+{"_id": "45249335", "department": "DIGITAL SOLUTIONS", "name": "Michael Chen", "staffId": "45249335", "tableNumber": "18"}
+{"_id": "45258554", "department": "TRADING SOLUTIONS", "name": "Hobby He", "staffId": "45258554", "tableNumber": "20"}
+{"_id": "45258560", "department": "DATA, REPORTING & ESG SOLNS", "name": "Jonny Luo", "staffId": "45258560", "tableNumber": "21"}
+{"_id": "45263008", "department": "DATA, REPORTING & ESG SOLNS", "name": "Warde Ye", "staffId": "45263008", "tableNumber": "22"}
+{"_id": "45266324", "department": "WPS CTO", "name": "Jasmine Yao", "staffId": "45266324", "tableNumber": "24"}
+{"_id": "45267635", "department": "TRADING SOLUTIONS", "name": "Claire Li", "staffId": "45267635", "tableNumber": "25"}
+{"_id": "45268039", "department": "DIGITAL SOLUTIONS", "name": "Mian Zhang", "staffId": "45268039", "tableNumber": "26"}
+{"_id": "45269184", "department": "WPS CTO", "name": "Caroline Zhang", "staffId": "45269184", "tableNumber": "27"}
+{"_id": "45271436", "department": "DIGITAL SOLUTIONS", "name": "Sylvester Cai", "staffId": "45271436", "tableNumber": "28"}
+{"_id": "45286847", "department": "INVESTMENT SOLUTIONS", "name": "Pretzel Li", "staffId": "45286847", "tableNumber": "29"}
+{"_id": "45310998", "department": "DATA, REPORTING & ESG SOLNS", "name": "Sonny Zhang", "staffId": "45310998", "tableNumber": "30"}
+{"_id": "45324730", "department": "ASSET MANAGEMENT TECH", "name": "Shawn Xiao", "staffId": "45324730", "tableNumber": "31"}
+{"_id": "45333585", "department": "INVESTMENT SOLUTIONS", "name": "Peter Fu", "staffId": "45333585", "tableNumber": "32"}
+{"_id": "45335059", "department": "INVESTMENT SOLUTIONS", "name": "Felix Qi", "staffId": "45335059", "tableNumber": "33"}
+{"_id": "45352834", "department": "TRADING SOLUTIONS", "name": "Ross Li", "staffId": "45352834", "tableNumber": "34"}
+{"_id": "45359451", "department": "DIGITAL SOLUTIONS", "name": "Hui Wang", "staffId": "45359451", "tableNumber": "35"}
+{"_id": "45374072", "department": "WPS CTO", "name": "Wood Zhang", "staffId": "45374072", "tableNumber": "36"}
+{"_id": "45374861", "department": "DATA, REPORTING & ESG SOLNS", "name": "Long Wang", "staffId": "45374861", "tableNumber": "37"}
+{"_id": "45378183", "department": "DIGITAL SOLUTIONS", "name": "Canvas Lin", "staffId": "45378183", "tableNumber": "38"}
+{"_id": "45394258", "department": "DIGITAL SOLUTIONS", "name": "Jim Zhang", "staffId": "45394258", "tableNumber": "39"}
+{"_id": "45406624", "department": "DIGITAL SOLUTIONS", "name": "Edward Deng", "staffId": "45406624", "tableNumber": "40"}
+{"_id": "45410590", "department": "DATA, REPORTING & ESG SOLNS", "name": "Jiawei Huang", "staffId": "45410590", "tableNumber": "41"}
+{"_id": "45417682", "department": "INVESTMENT SOLUTIONS", "name": "Yann Zhu", "staffId": "45417682", "tableNumber": "42"}
+{"_id": "45422677", "department": "DIGITAL SOLUTIONS", "name": "Nim Jiang", "staffId": "45422677", "tableNumber": "43"}
+{"_id": "45424276", "department": "TRADING SOLUTIONS", "name": "Eric Fan", "staffId": "45424276", "tableNumber": "45"}
+{"_id": "45430481", "department": "TRADING SOLUTIONS", "name": "Darjeeling Du", "staffId": "45430481", "tableNumber": "46"}
+{"_id": "45431093", "department": "DATA, REPORTING & ESG SOLNS", "name": "Loura Guo", "staffId": "45431093", "tableNumber": "47"}
+{"_id": "45431947", "department": "INVESTMENT SOLUTIONS", "name": "Kathy Wu", "staffId": "45431947", "tableNumber": "49"}
+{"_id": "45432046", "department": "DATA, REPORTING & ESG SOLNS", "name": "Kang Qi", "staffId": "45432046", "tableNumber": "50"}
+{"_id": "45433204", "department": "TRUST", "name": "Zefan Lu", "staffId": "45433204", "tableNumber": "51"}
+{"_id": "45439953", "department": "WPS CTO", "name": "Ming Chen", "staffId": "45439953", "tableNumber": "52"}
+{"_id": "45447449", "department": "DIGITAL SOLUTIONS", "name": "Joshua Gou", "staffId": "45447449", "tableNumber": "53"}
+{"_id": "45447458", "department": "TRADING SOLUTIONS", "name": "Joanna Lin", "staffId": "45447458", "tableNumber": "54"}
+{"_id": "45447817", "department": "INVESTMENT SOLUTIONS", "name": "Zilong Feng", "staffId": "45447817", "tableNumber": "1"}
+{"_id": "45451026", "department": "INVESTMENT SOLUTIONS", "name": "Jian Xie", "staffId": "45451026", "tableNumber": "2"}
+{"_id": "45451878", "department": "TRADING SOLUTIONS", "name": "Scarlett Cao", "staffId": "45451878", "tableNumber": "3"}
+{"_id": "45454233", "department": "DIGITAL SOLUTIONS", "name": "Eason Cheng", "staffId": "45454233", "tableNumber": "4"}
+{"_id": "45454809", "department": "DIGITAL SOLUTIONS", "name": "Billy He", "staffId": "45454809", "tableNumber": "5"}
+{"_id": "45455412", "department": "TRADING SOLUTIONS", "name": "Qi Yang", "staffId": "45455412", "tableNumber": "6"}
+{"_id": "45459433", "department": "INVESTMENT SOLUTIONS", "name": "Marco Lai", "staffId": "45459433", "tableNumber": "8"}
+{"_id": "45460550", "department": "INVESTMENT SOLUTIONS", "name": "Mandy He", "staffId": "45460550", "tableNumber": "10"}
+{"_id": "45460552", "department": "INVESTMENT SOLUTIONS", "name": "Lucas Deng", "staffId": "45460552", "tableNumber": "11"}
+{"_id": "45460839", "department": "DIGITAL SOLUTIONS", "name": "Jiayi Wang", "staffId": "45460839", "tableNumber": "12"}
+{"_id": "45460864", "department": "DIGITAL SOLUTIONS", "name": "Clara Ma", "staffId": "45460864", "tableNumber": "13"}
+{"_id": "45461499", "department": "DIGITAL SOLUTIONS", "name": "Zhan Lin", "staffId": "45461499", "tableNumber": "14"}
+{"_id": "45461742", "department": "INVESTMENT SOLUTIONS", "name": "Sam Li", "staffId": "45461742", "tableNumber": "15"}
+{"_id": "45463737", "department": "INVESTMENT SOLUTIONS", "name": "Bo Deng", "staffId": "45463737", "tableNumber": "16"}
+{"_id": "45468156", "department": "TRADING SOLUTIONS", "name": "Rocky Luo", "staffId": "45468156", "tableNumber": "17"}
+{"_id": "45479606", "department": "DIGITAL SOLUTIONS", "name": "jackdeng Deng", "staffId": "45479606", "tableNumber": "18"}
+{"_id": "45479612", "department": "DATA, REPORTING & ESG SOLNS", "name": "Harlan Zhong", "staffId": "45479612", "tableNumber": "19"}
+{"_id": "45479804", "department": "DIGITAL SOLUTIONS", "name": "Dickson Li", "staffId": "45479804", "tableNumber": "20"}
+{"_id": "45479834", "department": "TRADING SOLUTIONS", "name": "Quinn Zhu", "staffId": "45479834", "tableNumber": "21"}
+{"_id": "45479992", "department": "DATA, REPORTING & ESG SOLNS", "name": "Joe Wei", "staffId": "45479992", "tableNumber": "22"}
+{"_id": "45480873", "department": "INVESTMENT SOLUTIONS", "name": "Benson Huang", "staffId": "45480873", "tableNumber": "24"}
+{"_id": "45482323", "department": "WPS CTO", "name": "Vivian Tang", "staffId": "45482323", "tableNumber": "25"}
+{"_id": "45482820", "department": "DATA, REPORTING & ESG SOLNS", "name": "Benz Zhong", "staffId": "45482820", "tableNumber": "26"}
+{"_id": "45482984", "department": "WPS CTO", "name": "Anlier Shen", "staffId": "45482984", "tableNumber": "27"}
+{"_id": "43650571", "department": "TRADING SOLUTIONS", "name": "Zhi Yang", "staffId": "43650571", "tableNumber": "28"}
+{"_id": "43431920", "department": "DATA, REPORTING & ESG SOLNS", "name": "Farsin Zhang", "staffId": "43431920", "tableNumber": "29"}
+{"_id": "45045932", "department": "DIGITAL SOLUTIONS", "name": "Jacob Xu", "staffId": "45045932", "tableNumber": "30"}
+{"_id": "43912748", "department": "DIGITAL SOLUTIONS", "name": "Kyle Yao", "staffId": "43912748", "tableNumber": "31"}
+{"_id": "43719255", "department": "TRADING SOLUTIONS", "name": "Tomsun Ren", "staffId": "43719255", "tableNumber": "32"}

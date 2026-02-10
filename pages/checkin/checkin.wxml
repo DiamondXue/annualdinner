@@ -30,8 +30,8 @@
     </view>
   </view>
 
-  <!-- 签到状态 -->
-  <view class="checkin-status" wx:if="{{checkInStatus}}">
+  <!-- 签到状态（仅在确认已签到时显示） -->
+  <view class="checkin-status" wx:if="{{checkInStatus && checkInStatus.isCheckedIn}}">
     <view class="status-card checked-in">
       <view class="status-icon">✅</view>
       <view class="status-content">
@@ -85,7 +85,7 @@
         loading="{{isCheckingIn}}">
         {{isCheckingIn ? '签到中...' : (hasLocationAuth ? '立即签到' : '获取位置权限')}}
       </button>
-      <text class="button-desc">{{hasLocationAuth ? '点击签到获取抽奖码' : '请先授权位置信息'}}</text>
+      <text class="button-desc">{{hasLocationAuth ? '点击签到' : '请先授权位置信息'}}</text>
     </view>
   </view>
 

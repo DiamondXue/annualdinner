@@ -85,6 +85,13 @@ Page({
         // If schedule was not provided by backend, keep default schedule
         if (!remote.schedule) merged.schedule = defaults.schedule
 
+        // append meeting room name based on user's department
+        const currentUser = this.data.userInfo || wx.getStorageSync('userInfo') || {}
+        const dept = (currentUser.department || '').toString()
+        const baseLocation = merged.location || defaults.location || '酒店'
+        const room = this._roomForDepartment(dept)
+        merged.location = baseLocation + (room ? ' · ' + room : '')
+
         this.setData({
           eventInfo: merged
         })
@@ -103,6 +110,17 @@ Page({
     }
   },
 
+  // map a department string to a room name
+  _roomForDepartment(department) {
+    if (!department) return '卡尔顿一厅'
+    const d = department.toUpperCase()
+    if (d.includes('TRADING')) return '宴会厅A厅'
+    if (d.includes('DIGITAL')) return '宴会厅C厅'
+    if (d.includes('WPS CTO') || d.includes('WPS_CTO') || d.includes('WPSCTO')) return '宴会厅B厅'
+    if (d.includes('INVESTMENT')) return '宴会厅B厅'
+    return '卡尔顿一厅'
+  },
+
   /**
    * 获取默认活动信息
    */
@@ -115,7 +133,7 @@ Page({
       schedule: [
         { time: '18:00-18:30', title: '入场签到', speaker: '酒店会议室' },
         { time: '18:30-19:30', title: '主题演讲', speaker: '酒店会议室' },
-        { time: '19:30-20:30', title: '晚宴', speaker: '酒店宴会厅' }
+        { time: '19:30-20:30', title: '晚宴', speaker: '酒店豪华宴会厅' }
       ]
     }
   },

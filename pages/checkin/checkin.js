@@ -123,17 +123,10 @@ Page({
       const userInfo = wx.getStorageSync('userInfo')
       if (!userInfo || !userInfo.staffId) return
   
-      // 先检查本地是否有缓存
+      // 读取本地缓存但不立即当作已签到，优先使用服务器数据
       const localCheckIn = wx.getStorageSync('checkInStatus')
-      if (localCheckIn && localCheckIn.checkInTime) {
-        this.setData({
-          checkInStatus: {
-            ...localCheckIn,
-            isCheckedIn: true // 本地缓存视为已签到
-          }
-        })
-      }
-  
+      const hasLocal = !!(localCheckIn && localCheckIn.checkInTime)
+
       // 从服务器获取最新状态
       const res = await wx.cloud.callFunction({
         name: 'getCheckInStatus',
@@ -153,17 +146,36 @@ Page({
                       serverData.isCheckedIn ||
                       !!serverData.checkInTime
         }
-        
+
         this.setData({ checkInStatus: newStatus })
         // 更新本地缓存
         wx.setStorageSync('checkInStatus', newStatus)
+      } else if (hasLocal) {
+        // 服务器没有数据 but local cache exists — use local as fallback
+        this.setData({
+          checkInStatus: {
+            ...localCheckIn,
+            isCheckedIn: true
+          }
+        })
       }
     } catch (error) {
       console.error('获取签到状态失败:', error)
-      wx.showToast({
-        title: '获取状态失败，请下拉刷新',
-        icon: 'none'
-      })
+      // 如果请求失败但本地有缓存，则使用本地缓存（离线模式）
+      const localCheckIn = wx.getStorageSync('checkInStatus')
+      if (localCheckIn && localCheckIn.checkInTime) {
+        this.setData({
+          checkInStatus: {
+            ...localCheckIn,
+            isCheckedIn: true
+          }
+        })
+      } else {
+        wx.showToast({
+          title: '获取状态失败，请下拉刷新',
+          icon: 'none'
+        })
+      }
     }
   },
 
