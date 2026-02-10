@@ -85,6 +85,19 @@ Page({
 
         if (result.success) {
           // 登录成功，保存用户信息
+          console.log('登录成功，用户数据:', result)
+
+          if (result.debug) {
+            console.log('调试信息:', result.debug)
+            if (result.debug.tableNumberValue === null || result.debug.tableNumberValue === undefined) {
+              wx.showModal({
+                title: '调试信息',
+                content: `tableNumber为${result.debug.tableNumberValue}，原始数据：${JSON.stringify(result.debug.rawData)}`,
+                showCancel: false
+              })
+            }
+          }
+
           const app = getApp()
           app.setGlobalUserInfo(result.userInfo)
 

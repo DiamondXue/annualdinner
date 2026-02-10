@@ -38,14 +38,24 @@ exports.main = async (event, context) => {
     // 获取员工信息
     const staffInfo = result.data[0]
 
+    // 调试 - 打印原始数据
+    console.log('员工原始数据:', staffInfo)
+    console.log('tableNumber 值:', staffInfo.tableNumber)
+    console.log('包含 tableNumber 字段:', 'tableNumber' in staffInfo)
+
     return {
       success: true,
       message: '登录成功',
+      debug: {
+        rawData: staffInfo,
+        hasTableNumber: 'tableNumber' in staffInfo,
+        tableNumberValue: staffInfo.tableNumber
+      },
       userInfo: {
         staffId: staffInfo.staffId,
         name: staffInfo.name,
         department: staffInfo.department,
-        tableNumber: staffInfo.tableNumber
+        tableNumber: staffInfo.tableNumber || null
       }
     }
 
