@@ -51,8 +51,8 @@
       <view class="feature-icon lottery-icon">
         <text class="icon-text">🎁</text>
       </view>
-      <text class="feature-title">我的抽奖码</text>
-      <text class="feature-desc">查看抽奖号码</text>
+      <text class="feature-title">有奖问答</text>
+      <text class="feature-desc">在线有奖问答</text>
     </view>
 
     <view class="feature-item" bindtap="navigateToProfile">

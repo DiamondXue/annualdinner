@@ -194,9 +194,27 @@ Page({
    * 导航到抽奖码页面（暂不开放）
    */
   navigateToLottery() {
-    wx.showToast({
-      title: '抽奖功能暂未开放',
-      icon: 'none'
+    const url = 'https://kahoot.it/'
+
+    // 复制链接到剪贴板并提示用户在外部浏览器打开
+    wx.setClipboardData({
+      data: url,
+      success: () => {
+        wx.showModal({
+          title: '有奖问答',
+          content: `已经复制网址${url}，请在外部浏览器打开，并且输入主持人提供的游戏PIN码进入有奖问答环节`,
+          showCancel: false,
+          confirmText: '好的'
+        })
+      },
+      fail: () => {
+        wx.showModal({
+          title: '有奖问答',
+          content: `请手动打开链接：${url}`,
+          showCancel: false,
+          confirmText: '知道了'
+        })
+      }
     })
   },
 
