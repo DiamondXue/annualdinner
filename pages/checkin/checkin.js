@@ -348,7 +348,7 @@ Page({
 
       this.setData({
         locationStatus: locationStatus,
-        canCheckIn: distance !== null && distance <= 5000 && location.accuracy <= 100
+        canCheckIn: distance !== null && distance <= 500 && location.accuracy <= 100
       })
 
       wx.hideLoading()
