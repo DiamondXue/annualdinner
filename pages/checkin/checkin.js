@@ -51,8 +51,8 @@ Page({
       // 检查签到状态
       await this.loadCheckInStatus()
 
-      // 如果已签到，直接显示签到结果
-      if (this.data.checkInStatus) {
+      // 如果已签到，直接显示签到结果（仅当 isCheckedIn 为 true 时视为已签到）
+      if (this.data.checkInStatus && this.data.checkInStatus.isCheckedIn) {
         this.setData({ isLoading: false })
         return
       }
@@ -187,9 +187,11 @@ Page({
       const setting = await wx.getSetting()
       const hasAuth = setting.authSetting['scope.userLocation']
 
+      console.log('位置权限状态:', hasAuth)
+
       this.setData({
         hasLocationAuth: !!hasAuth,
-        showAuthButton: hasAuth === undefined || hasAuth === false
+        showAuthButton: hasAuth === false
       })
 
       if (hasAuth) {
@@ -207,6 +209,9 @@ Page({
             }
           }
         })
+      } else if (hasAuth === undefined) {
+        // 首次请求权限，直接获取位置会弹出授权提示
+        await this.getLocation()
       }
     } catch (error) {
       console.error('检查权限失败:', error)
@@ -222,10 +227,8 @@ Page({
         title: '请求权限中...',
         mask: true
       })
-
-      await wx.authorize({
-        scope: 'scope.userLocation'
-      })
+      // 直接调用 getLocation 以触发授权弹窗（wx.authorize 对定位已不推荐）
+      await this.getLocation()
 
       this.setData({
         hasLocationAuth: true,
@@ -233,13 +236,17 @@ Page({
       })
 
       wx.hideLoading()
-      await this.getLocation()
     } catch (error) {
       console.error('授权失败:', error)
       wx.hideLoading()
-      
-      if (error.errMsg.includes('auth deny') || error.errMsg.includes('auth denied')) {
-        // 用户拒绝授权，引导去设置页
+      const errMsg = (error && (error.errMsg || error.message)) || ''
+
+      if (errMsg.includes('auth') || errMsg.includes('auth deny') || errMsg.includes('auth denied') || error.errCode === 10001) {
+        this.setData({
+          hasLocationAuth: false,
+          showAuthButton: true
+        })
+
         wx.showModal({
           title: '权限被拒绝',
           content: '请在系统设置中允许位置权限，否则无法完成签到',
@@ -250,12 +257,12 @@ Page({
             }
           }
         })
+      } else if (errMsg.includes('timeout') || error.errCode === 10003) {
+        wx.showToast({ title: '定位超时，请重试', icon: 'none' })
+      } else if (errMsg.includes('enable') || errMsg.includes('system') || error.errCode === 10002) {
+        wx.showToast({ title: '请开启手机GPS定位服务', icon: 'none' })
       } else {
-        wx.showToast({
-          title: '获取位置权限失败',
-          icon: 'none',
-          duration: 2000
-        })
+        wx.showToast({ title: '获取位置权限失败', icon: 'none', duration: 2000 })
       }
     }
   },
@@ -292,7 +299,8 @@ Page({
       const location = await wx.getLocation({
         type: 'gcj02',
         altitude: false,
-        isHighAccuracy: true // 开启高精度定位
+        isHighAccuracy: true, // 开启高精度定位
+        highAccuracyExpireTime: 3000 // 高精度定位超时时间（毫秒）
       })
 
       // 计算距离
@@ -350,16 +358,24 @@ Page({
       wx.hideLoading()
 
       let errorMsg = '获取位置失败'
-      if (error.errMsg && error.errMsg.includes('auth')) {
+      const errMsg = error.errMsg || error.message || ''
+
+      if (errMsg.includes('auth') || errMsg.includes('AUTH') || error.errCode === 10001) {
         errorMsg = '请授权位置信息'
         this.setData({
           hasLocationAuth: false,
           showAuthButton: true
         })
-      } else if (error.errMsg && error.errMsg.includes('enable')) {
-        errorMsg = '请开启手机定位服务'
-      } else if (error.errMsg && error.errMsg.includes('timeout')) {
+      } else if (errMsg.includes('enable') || errMsg.includes('system') || error.errCode === 10002) {
+        errorMsg = '请开启手机GPS定位服务'
+      } else if (errMsg.includes('timeout') || error.errCode === 10003) {
         errorMsg = '定位超时，请重试'
+      } else if (errMsg.includes('permission') || errMsg.includes('permission denied')) {
+        errorMsg = '请在设置中允许位置权限'
+        this.setData({
+          hasLocationAuth: false,
+          showAuthButton: true
+        })
       }
 
       wx.showToast({
