@@ -11,7 +11,11 @@ Page({
     checkInStatus: null,
     canCheckIn: false,
     isCheckingIn: false,
-    isLoading: true
+    isLoading: true,
+    // 未签到名单相关
+    showUnchecked: false,
+    uncheckedByDepartment: [],
+    loadingUnchecked: false
   },
 
   /**
@@ -101,6 +105,89 @@ Page({
         eventInfo: this.getDefaultEventInfo()
       })
     }
+  },
+
+  /**
+   * 切换显示未签到名单
+   */
+  async toggleUnchecked() {
+    const userInfo = wx.getStorageSync('userInfo') || {}
+    const staffId = userInfo.staffId || ''
+
+    // 仅允许已签到且工号为 43334382 的用户查看
+    if (!this.data.checkInStatus || !this.data.checkInStatus.isCheckedIn) {
+      wx.showToast({ title: '请先签到后查看未签到名单', icon: 'none' })
+      return
+    }
+
+    if (String(staffId) !== '43334382') {
+      wx.showToast({ title: '您无权限查看未签到名单', icon: 'none' })
+      return
+    }
+
+    const show = !this.data.showUnchecked
+    this.setData({ showUnchecked: show })
+    if (show && (!this.data.uncheckedByDepartment || this.data.uncheckedByDepartment.length === 0)) {
+      await this.loadUncheckedStaff()
+    }
+  },
+
+  /**
+   * 加载未签到名单（按部门分组）
+   */
+  async loadUncheckedStaff() {
+    try {
+      this.setData({ loadingUnchecked: true })
+      const res = await wx.cloud.callFunction({ name: 'listUncheckedStaff', data: {} })
+      if (res && res.result && res.result.success) {
+        this.setData({ uncheckedByDepartment: res.result.data || [] })
+      } else if (res && res.result && !res.result.success) {
+        wx.showToast({ title: res.result.message || '获取未签到名单失败', icon: 'none' })
+      } else {
+        wx.showToast({ title: '获取未签到名单失败', icon: 'none' })
+      }
+    } catch (error) {
+      console.error('加载未签到名单失败:', error)
+      wx.showToast({ title: '加载未签到名单失败', icon: 'none' })
+    } finally {
+      this.setData({ loadingUnchecked: false })
+    }
+  },
+
+  /**
+   * 复制某个部门的未签到名单到剪贴板
+   */
+  copyDepartment(e) {
+    const didx = e.currentTarget.dataset.didx
+    const dept = (this.data.uncheckedByDepartment || [])[didx]
+    if (!dept) return
+    const lines = (dept.members || []).map(m => `${m.staffId} - ${m.name}`).join('\n')
+    const text = `${dept.department}\n${lines}`
+    wx.setClipboardData({
+      data: text,
+      success: () => {
+        wx.showToast({ title: '已复制', icon: 'success' })
+      }
+    })
+  },
+
+  /**
+   * 复制全部未签到名单到剪贴板
+   */
+  copyAll() {
+    const groups = this.data.uncheckedByDepartment || []
+    if (groups.length === 0) {
+      wx.showToast({ title: '名单为空', icon: 'none' })
+      return
+    }
+    const parts = groups.map(g => `${g.department}\n${(g.members || []).map(m => `${m.staffId} - ${m.name}`).join('\n')}`)
+    const text = parts.join('\n\n')
+    wx.setClipboardData({
+      data: text,
+      success: () => {
+        wx.showToast({ title: '已复制全部名单', icon: 'success' })
+      }
+    })
   },
 
   /**
@@ -469,9 +556,14 @@ Page({
         })
 
         // 延迟后返回首页
-        setTimeout(() => {
-          wx.navigateBack()
-        }, 2000)
+        const userInfo = wx.getStorageSync('userInfo') || {}
+        const staffId = String(userInfo.staffId || '')
+        // 如果是特殊管理员 43334382，则不要自动返回，留在页面以便查看未签到名单
+        if (staffId !== '43334382') {
+          setTimeout(() => {
+            wx.navigateBack()
+          }, 2000)
+        }
 
       } else {
         // 签到失败

@@ -87,6 +87,36 @@
       </button>
       <text class="button-desc">{{hasLocationAuth ? '点击签到' : '请先授权位置信息'}}</text>
     </view>
+
+    <!-- 未签到名单切换与列表已移至页面下方（签过到后可见） -->
+  </view>
+
+  <!-- 未签到名单（签过到的用户可见，仅在已签到后显示切换） -->
+  <view wx:if="{{checkInStatus && checkInStatus.isCheckedIn}}">
+    <view class="unchecked-toggle">
+      <button class="small-btn" bindtap="toggleUnchecked">{{showUnchecked ? '隐藏未签到名单' : '显示未签到名单'}}</button>
+    </view>
+  </view>
+
+  <!-- 未签到名单按部门显示（独立于签/未签显示） -->
+  <view class="unchecked-list" wx:if="{{showUnchecked}}">
+    <view wx:if="{{loadingUnchecked}}">加载中...</view>
+    <view class="unchecked-actions">
+      <button class="small-btn" bindtap="copyAll">复制全部名单</button>
+    </view>
+    <block wx:for="{{uncheckedByDepartment}}" wx:for-item="dept" wx:for-index="didx" wx:key="department">
+      <view class="dept-group">
+        <view class="dept-header">{{dept.department}}（{{dept.members.length}}）
+          <button class="tiny-copy-btn" bindtap="copyDepartment" data-didx="{{didx}}">复制</button>
+        </view>
+        <view class="dept-members">
+          <block wx:for="{{dept.members}}" wx:for-item="member" wx:for-index="midx" wx:key="staffId">
+            <view class="member-row">{{midx + 1}}. {{member.staffId}} - {{member.name}}</view>
+          </block>
+        </view>
+      </view>
+    </block>
+    <view wx:if="{{!loadingUnchecked && uncheckedByDepartment.length === 0}}">所有人员已签到或暂无名单</view>
   </view>
 
   <!-- 权限请求按钮 -->
