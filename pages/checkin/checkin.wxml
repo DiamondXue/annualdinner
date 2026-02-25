@@ -26,7 +26,7 @@
     <view class="notice-icon">⚠️</view>
     <view class="notice-content">
       <text class="notice-title">需要获取您的位置信息</text>
-      <text class="notice-desc">用于验证您是否在现场范围内，签到后会生成抽奖码</text>
+      <text class="notice-desc">用于验证您是否在现场范围内</text>
     </view>
   </view>
 
