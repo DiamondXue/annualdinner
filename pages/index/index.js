@@ -7,7 +7,9 @@ Page({
     userInfo: {},
     eventInfo: null,
     checkInStatus: null,
-    isLoading: true
+    isLoading: true,
+    isLucky: false,
+    luckyMessage: ''
   },
 
   /**
@@ -24,7 +26,8 @@ Page({
     // 每次显示页面时重新加载签到状态和活动信息
     await Promise.all([
       this.loadCheckInStatus(),
-      this.loadEventInfo()
+      this.loadEventInfo(),
+      this.checkLucky()
     ])
   },
 
@@ -47,10 +50,11 @@ Page({
         userInfo: userInfo
       })
 
-      // 并行加载活动信息和签到状态
+      // 并行加载活动信息、签到状态和幸运儿名单检查
       await Promise.all([
         this.loadEventInfo(),
-        this.loadCheckInStatus()
+        this.loadCheckInStatus(),
+        this.checkLucky()
       ])
 
     } catch (error) {
@@ -114,10 +118,10 @@ Page({
   _roomForDepartment(department) {
     if (!department) return '卡尔顿一厅'
     const d = department.toUpperCase()
-    if (d.includes('TRADING')) return '宴会厅A厅'
-    if (d.includes('DIGITAL')) return '宴会厅C厅'
-    if (d.includes('WPS CTO') || d.includes('WPS_CTO') || d.includes('WPSCTO')) return '宴会厅B厅'
-    if (d.includes('INVESTMENT')) return '宴会厅B厅'
+    if (d.includes('TRADING')) return '宴会厅B厅'
+    if (d.includes('DIGITAL')) return '宴会厅A厅'
+    if (d.includes('WEALTH CTO') || d.includes('WEALTH_CTO') || d.includes('WEALTHCTO')) return '宴会厅C厅'
+    if (d.includes('INVESTMENT')) return '宴会厅C厅'
     return '卡尔顿一厅'
   },
 
@@ -161,6 +165,31 @@ Page({
       }
     } catch (error) {
       console.error('获取签到状态失败:', error)
+    }
+  },
+
+  /**
+   * 检查当前用户是否在幸运儿名单中
+   */
+  async checkLucky() {
+    try {
+      const userInfo = this.data.userInfo || wx.getStorageSync('userInfo') || {}
+      const staffId = userInfo.staffId
+      if (!staffId) return
+
+      const res = await wx.cloud.callFunction({
+        name: 'getLuckyWinners',
+        data: { staffId }
+      })
+
+      if (res.result && res.result.success) {
+        this.setData({
+          isLucky: !!res.result.isLucky,
+          luckyMessage: res.result.message || ''
+        })
+      }
+    } catch (error) {
+      console.error('获取幸运儿信息失败:', error)
     }
   },
 

@@ -81,6 +81,16 @@
     </view>
   </view>
 
+  <!-- 预热有奖问答（仅对幸运儿显示） -->
+  <view class="pre-lottery" wx:if="{{isLucky}}">
+    <view class="section-header">
+      <text class="section-title">预热有奖问答</text>
+    </view>
+    <view class="notice-card">
+      <text class="notice-text">{{luckyMessage}}</text>
+    </view>
+  </view>
+
   <!-- 签到状态 -->
   <view class="checkin-status" wx:if="{{checkInStatus}}">
     <view class="status-card">

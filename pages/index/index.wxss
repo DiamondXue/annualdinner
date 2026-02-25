@@ -61,6 +61,25 @@
   box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.05);
 }
 
+/* 预热有奖问答样式（与活动信息卡片一致） */
+.pre-lottery {
+  background: white;
+  border-radius: 16rpx;
+  padding: 32rpx;
+  margin-bottom: 32rpx;
+  box-shadow: 0 4rpx 12rpx rgba(221, 18, 18, 0.05);
+}
+
+.notice-card {
+  padding: 0; /* 内容间距由 pre-lottery 提供 */
+}
+
+.notice-text {
+  font-size: 28rpx;
+  color: #eb1a1a;
+  line-height: 1.6;
+}
+
 .event-header {
   display: flex;
   align-items: center;
