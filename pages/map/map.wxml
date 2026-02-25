@@ -2,7 +2,7 @@
 <view class="container">
   <!-- 页面标题 -->
   <view class="page-title">
-    <text>请到3楼豪华宴会厅参加晚宴</text>
+    <text>请到二楼加层豪华宴会厅参加晚宴</text>
     <view class="subtitle">您的桌号已高亮显示</view>
   </view>
 
