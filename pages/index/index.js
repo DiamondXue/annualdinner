@@ -135,9 +135,9 @@ Page({
       "location": "广州丽思卡尔顿酒店",
       isActive: true,
       schedule: [
-        { time: '18:00-18:30', title: '入场签到', speaker: '酒店会议室' },
-        { time: '18:30-19:30', title: '主题演讲', speaker: '酒店会议室' },
-        { time: '19:30-20:30', title: '晚宴', speaker: '酒店豪华宴会厅' }
+        { time: '17:00-17:15', title: '入场签到', speaker: '酒店会议室' },
+        { time: '17:30-18:30', title: '主题演讲', speaker: '酒店会议室' },
+        { time: '18:45-20:00', title: '晚宴', speaker: '酒店豪华宴会厅' }
       ]
     }
   },
